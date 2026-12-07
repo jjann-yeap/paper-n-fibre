@@ -1041,15 +1041,26 @@ main {
 
 @media (max-width: 360px) {
     .brand-cart-group {
-        gap: 6px;
+        gap: 0;
     }
 
     .header-cart {
-        gap: 6px;
+        gap: 2px;
+        font-size: .8125rem;
     }
 
     .cart-trigger {
-        gap: 4px;
+        gap: 2px;
+    }
+
+    .logo {
+        padding-right: .5rem !important;
+        padding-left: .5rem !important;
+    }
+
+    .checkout-button {
+        padding-right: .25rem !important;
+        padding-left: .25rem !important;
     }
 
 }

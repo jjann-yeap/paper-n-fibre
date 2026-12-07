@@ -24,8 +24,8 @@ const pages = inItemsFolder
 const header = 
   `<header class="site-header navbar d-flex flex-wrap align-items-center p-3 py-md-4 px-md-3 px-xxl-5">
     <div class="brand-cart-group w-100 w-xl-auto">
-      <a class="logo w-auto py-3 px-1 px-sm-3" href="${inItemsFolder ? "../index.html" : "index.html"}">
-        <b class="text-uppercase small d-sm-none">Paper &amp; Fibre</b>
+      <a class="logo w-auto py-3 px-2 px-sm-3" href="${inItemsFolder ? "../index.html" : "index.html"}">
+        <b class="text-uppercase fs-6 d-sm-none">Paper &amp; Fibre</b>
         <b class="text-uppercase fs-4 d-none d-sm-block">Paper &amp; Fibre</b>
         <small class="text-uppercase d-none d-sm-block ">Handmade Memorabilia for All Occasions</small>
       </a>
@@ -45,7 +45,7 @@ const header =
             <a class="button w-100 py-2 px-4" href="${inItemsFolder ? "../checkout.html" : "checkout.html"}" data-checkout>Checkout</a>
           </div>
         </div>
-        <a class="button checkout-button py-2 px-2 px-xxl-4" href="${inItemsFolder ? "../checkout.html" : "checkout.html"}" data-checkout>Checkout</a>
+        <a class="button checkout-button py-2 px-1 px-sm-2 px-xxl-4" href="${inItemsFolder ? "../checkout.html" : "checkout.html"}" data-checkout>Checkout</a>
       </div>
     </div>
     
