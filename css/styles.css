@@ -297,6 +297,12 @@ a {
     background: var(--values-background);
 }
 
+@media (max-width: 575px) {
+    .values .value-card {
+        min-height: 11rem;
+    }
+}
+
 .values b {
     font-family: var(--font-logo);
     font-weight: 400;
