@@ -247,11 +247,18 @@ a {
     text-align: center;
 }
 
+/* homepage's hero */
 .home-hero {
     position: relative;
     overflow: hidden;
     border-radius: 28px;
     background: var(--peach);
+}
+
+@media (max-width: 720px) {
+    .home-hero {
+        --bs-aspect-ratio: 65%;
+    }
 }
 
 .home-hero>img {
