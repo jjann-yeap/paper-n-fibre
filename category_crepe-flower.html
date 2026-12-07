@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Paper &amp; Fibre - Crepe Flower</title>
+
+  <!-- favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon/favicon-96x96.png">
+  <link rel="shortcut icon" href="favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Jacques+Francois+Shadow&amp;family=Nunito:wght@600&amp;family=Roboto:wght@100..900&amp;family=Work+Sans:wght@400&amp;display=swap"
+    rel="stylesheet">
+
+  <!-- css -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- javascript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="script/header-footer.js" defer></script>
+</head>
+
+<body>
+
+  <!-- header -->
+  <div id="site-header"></div>
+
+  <!-- page content -->
+  <main>
+
+    <div class="catalog px-3 px-md-5 min-vh-100">
+
+      <!-- breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb small mb-4">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Crepe flower</li>
+        </ol>
+      </nav>
+
+      <!-- catalog title -->
+      <div class="catalog-head">
+        <h1 class="fs-3 m-0 mb-1">Crepe Flower</h1>
+        <p class="m-0">Crafted by hand, blooming forever. Beautiful crepe paper flowers for every occasion.</p>
+      </div>
+
+      <!-- sidebar + catalog content -->
+      <div class="catalog-layout row g-4 mt-3">
+
+        <aside class="filters col-12 col-lg-3 pt-5">
+          <div class="row g-3">
+
+            <!-- aside -->
+            <div class="filter col-6 col-lg-12 mb-4">
+              <b class="mb-2">Craft</b>
+              <label class="my-2"><input type="checkbox"> Amigurumi</label>
+              <label class="my-2"><input type="checkbox"> Origami</label>
+              <label class="my-2"><input type="checkbox"> Needle-felt</label>
+              <label class="my-2"><input type="checkbox" checked> Crepe flower</label>
+              <label class="my-2"><input type="checkbox"> Pepakura</label>
+              <label class="my-2"><input type="checkbox"> Papier-mâché</label>
+            </div>
+            <div class="filter col-6 col-lg-12 mb-4">
+              <b class="mb-2">Size</b>
+              <label class="my-2"><input type="checkbox"><span> Small</span><span> (3–7 in)</span></label>
+              <label class="my-2"><input type="checkbox"><span> Medium</span><span> (7–10 in)</span></label>
+              <label class="my-2"><input type="checkbox"><span> Large</span><span> (12–14+ in)</span></label>
+            </div>
+            <div class="filter col-6 col-lg-12 mb-4">
+              <b class="mb-2">Price</b>
+              <label class="my-2"><input type="checkbox"> $10 - $25</label>
+              <label class="my-2"><input type="checkbox"> $25 - $48</label>
+              <label class="my-2"><input type="checkbox"> $50 - $100+</label>
+            </div>
+            <div class="filter col-6 col-lg-12 mb-4">
+              <b class="mb-2">Availability</b>
+              <label class="my-2"><input type="checkbox"> Ready to ship</label>
+              <label class="my-2"><input type="checkbox"> Made to Order</label>
+            </div>
+
+          </div>
+        </aside>
+
+        <!-- catalog content -->
+        <div class="catalog-results col-12 col-lg-9">
+
+          <div class="sort-row mb-2">
+            <select class="p-2">
+              <option>Sort: Newest</option>
+              <option>Price: Low to high</option>
+            </select>
+          </div>
+
+          <!-- row -->
+          <div class="cards row g-4 mt-n2">
+            
+            <!-- item 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/crepe-flower/dahlia1.png" alt="Dahlia" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Dahlia</h5>><span class="small">Crepe Flower</span></div>
+                    <div><small>starting</small><br>$6.99</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A purple crepe-paper dahlia with pointed petals that fan out in layers.</p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label>
+                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- item 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/crepe-flower/pink-peony-trans.png" alt="Peony" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Peonyn</h5><span class="small">Crepe Flower</span></div>
+                    <div><small>starting</small><br>$6.99</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A blush-pink crepe-paper peony with ruffled petals and a coral center.</p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label>
+                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div> 
+
+            <!-- item 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/crepe-flower/ranunculus-bunch.png" alt="Ranunculus" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Ranunculus</h5><span class="small">Crepe Flower</span></div>
+                    <div><small>starting</small><br>$6.99</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A blush-pink crepe-paper peony with ruffled petals and a coral center.</p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label>
+                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div> 
+
+          </div>
+          
+          <!-- page navigation bar -->
+          <!-- <div class="pagination my-4 mx-auto">‹ &nbsp; 1 &nbsp; 2 &nbsp; 3 &nbsp; ›</div> -->
+          
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- footer -->
+  <div id="site-footer"></div>
+</body>
+
+</html>
