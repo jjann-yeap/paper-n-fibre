@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Paper &amp; Fibre - Origami</title>
+
+  <!-- favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="favicon/favicon-96x96.png">
+  <link rel="shortcut icon" href="favicon/favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+
+  <!-- fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&amp;family=Jacques+Francois+Shadow&amp;family=Nunito:wght@600&amp;family=Roboto:wght@100..900&amp;family=Work+Sans:wght@400&amp;display=swap"
+    rel="stylesheet">
+
+  <!-- css -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- javascript -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="script/header-footer.js" defer></script>
+</head>
+
+<body>
+
+  <!-- header -->
+  <div id="site-header"></div>
+
+  <!-- page content -->
+  <main>
+    <div class="catalog px-3 px-md-5 min-vh-100">
+
+      <!-- breadcrumb -->
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb small mb-4">
+          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+          <li class="breadcrumb-item active" aria-current="page">Origami</li>
+        </ol>
+      </nav>
+
+      <!-- catalog title -->
+      <div class="catalog-head">
+        <h1 class="fs-3 m-0 mb-1">Origami</h1>
+        <p class="m-0">Folded from a square. Built for wonder. Infinite shapes from a single sheet.</p>
+      </div>
+
+      <!-- sidebar + catalog content -->
+      <div class="catalog-layout row g-4 mt-3">
+
+        <aside class="filters col-12 col-lg-3 pt-5">
+          <div class="row g-3">
+
+            <!-- aside -->
+            <div class="filter col-6 col-lg-12 mb-4">
+              <b class="mb-2">Craft</b>
+              <label class="my-2"><input type="checkbox"> Amigurumi</label>
+              <label class="my-2"><input type="checkbox" checked> Origami</label>
+              <label class="my-2"><input type="checkbox"> Needle-felt</label>
+              <label class="my-2"><input type="checkbox"> Crepe flower</label>
+              <label class="my-2"><input type="checkbox"> Pepakura</label>
+              <label class="my-2"><input type="checkbox"> Papier-mâché</label>
+            </div>
+            <div class="filter col-6 col-lg-12 mb-4">
+              <b class="mb-2">Size</b>
+              <label class="my-2"><input type="checkbox"><span> Small</span><span> (3–7 in)</span></label>
+              <label class="my-2"><input type="checkbox"><span> Medium</span><span> (7–10 in)</span></label>
+              <label class="my-2"><input type="checkbox"><span> Large</span><span> (12–14+ in)</span></label>
+            </div>
+            <div class="filter col-6 col-lg-12 mb-4">
+              <b class="mb-2">Price</b>
+              <label class="my-2"><input type="checkbox"> $10 - $25</label>
+              <label class="my-2"><input type="checkbox"> $25 - $48</label>
+              <label class="my-2"><input type="checkbox"> $50 - $100+</label>
+            </div>
+            <div class="filter col-6 col-lg-12 mb-4">
+              <b class="mb-2">Availability</b>
+              <label class="my-2"><input type="checkbox"> Ready to ship</label>
+              <label class="my-2"><input type="checkbox"> Made to Order</label>
+            </div>
+
+          </div>
+        </aside>
+
+        <!-- catalog content -->
+        <div class="catalog-results col-12 col-lg-9">
+
+          <div class="sort-row mb-2">
+            <select class="p-2">
+              <option>Sort: Newest</option>
+              <option>Price: Low to high</option>
+            </select>
+          </div>
+
+          <div class="cards row g-4 mt-n2">
+
+            <!-- item 1 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/origami/cat-trans.png" alt="Cat" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Cat</h5><span class="small">Origami</span></div>
+                    <div><small>starting</small><br>$8.00</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A seated orange cat with pointed ears and a curled tail.</p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label>
+                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- item 2 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/origami/dove.png" alt="Dove" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Dove</h5><span class="small">Origami</span></div>
+                    <div><small>starting</small><br>$8.00</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A white paper dove with outstretched wings and a fanned tail.</p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label>
+                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- item 3 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/origami/dragon.png" alt="Dragon" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Dragon</h5><span class="small">Origami</span></div>
+                    <div><small>starting</small><br>$8.00</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A blue paper dragon with angular wings and a pointed snout.</p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label>
+                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- item 4 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/origami/dragonfly.png" alt="Dragonfly" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Dragonfly</h5><span class="small">Origami</span></div>
+                    <div><small>starting</small><br>$8.00</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A purple dragonfly with long, narrow wings and a slender tail.
+                    </p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label>
+                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- item 5 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/origami/falcon.png" alt="Falcon" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Falcon</h5><span class="small">Origami</span></div>
+                    <div><small>starting</small><br>$8.00</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A slate-blue paper falcon with angular wings and a pointed beak.
+                    </p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label>
+                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- item 6 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/origami/koifish.png" alt="Koi Fish" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Koi Fish</h5><span class="small">Origami</span></div>
+                    <div><small>starting</small><br>$8.00</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A red paper koi with a sweeping tail and sharply folded fins.
+                    </p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label>
+                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- item 7 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/origami/puppy.png" alt="Puppy" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Puppy</h5>y<span class="small">[Origami]</span></div>
+                    <div><small>starting</small><br>$8.00</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A brown paper puppy with folded ears and an upturned tail.</p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label>
+                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- item 8 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/origami/swallow.png" alt="Swallow" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Swallow</h5><span class="small">Origami</span></div>
+                    <div><small>starting</small><br>$8.00</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A black paper swallow with swept wings and a forked tail.
+                    </p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label><button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+
+            <!-- item 9 -->
+            <div class="col-12 col-md-6 col-lg-4">
+              <article class="card h-100">
+                <a class="card-media ratio ratio-4x3" href="#">
+                  <img src="/img/origami/unicorn.png" alt="Unicorn" class="w-100 h-100">
+                </a>
+                <div class="card-body p-3">
+                  <div class="card-title">
+                    <div><h5 class="fs-6 mb-0">Unicorn</h5><span class="small">Origami</span></div>
+                    <div><small>starting</small><br>$8.00</div>
+                  </div>
+                  <div class="card-copy fs-6 mb-2">
+                    <p class="m-0 mb-2">Material: Paper</p>
+                    <p class="m-0 mb-2">Description: A white paper unicorn with an upright horn and a folded mane.
+                    </p>
+                  </div>
+                  <div class="card-actions mt-auto">
+                    <label class="qty py-0 px-1 small w-25">
+                      <span class="px-1">Quantity</span>
+                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                      </select>
+                    </label>
+                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- page navigation bar -->
+          <div class="pagination my-4 mx-auto">‹ &nbsp; 1 &nbsp; 2 &nbsp; 3 &nbsp; ›</div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- footer -->
+  <div id="site-footer"></div>
+</body>
+
+</html>
