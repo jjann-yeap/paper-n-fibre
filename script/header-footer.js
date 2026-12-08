@@ -76,20 +76,20 @@ const footer = `<footer class="site-footer py-5 px-3 px-md-5">
         <span class="small">HANDMADE MEMORABILIA FOR ALL OCCASIONS</span>
         <small class="mt-auto d-none d-md-block">&copy; 2026 All rights reserved.</small>
       </div>
-      <div class="footer-col col-4 col-md-2 pt-4">
+      <div class="footer-col footer-category col-6 col-md col-lg-3 pt-4">
         <h3 class="fs-6 m-0 mb-2">CATEGORY</h3>
         ${Object.entries(pages)
           .map(([n, u]) => `<a href="${u}">${n}</a>`)
           .join("")}
       </div>
-      <div class="footer-col col-4 col-md-3 pt-4">
+      <div class="footer-col col-6 col-md col-lg-2 pt-4">
         <h3 class="fs-6 m-0 mb-2">LINK</h3>
         <a href="#">Check Order Status</a>
         <a href="${inItemsFolder ? "../shipping-return-policy.html" : "shipping-return-policy.html"}">Shipping &amp; Returns</a>
         <a href="#">Track Your Package</a>
         <a href="#">Testimonial</a>
       </div>
-      <div class="footer-col col-4 col-md-3 pt-4">
+      <div class="footer-col footer-other col-12 col-md col-lg-3 pt-4">
         <h3 class="fs-6 m-0 mb-2">OTHER</h3>
         <a href="#">Gift Cards</a>
         <a href="#">Custom Request</a>

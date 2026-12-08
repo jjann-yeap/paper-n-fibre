@@ -94,7 +94,7 @@ a {
     flex: none;
     flex-direction: column;
     justify-content: center;
-    border-radius: 15px;
+    border-radius: var(--bs-border-radius-xl);
     color: var(--light-gray);
     background: var(--green);
     white-space: nowrap;
@@ -107,7 +107,6 @@ a {
 }
 
 .logo small {
-    line-height: 1.35;
     white-space: nowrap;
 }
 
@@ -134,7 +133,7 @@ a {
 
 .mobile-menu .dropdown-menu {
     border: 1px solid var(--rust);
-    border-radius: 8px;
+    border-radius: var(--bs-border-radius-lg);
     background: var(--paper);
     box-shadow: 0 6px 18px var(--popover-shadow);
 }
@@ -183,7 +182,7 @@ a {
     align-items: center;
     justify-content: center;
     border: 1px solid var(--rust);
-    border-radius: 7px;
+    border-radius: var(--bs-border-radius);
     color: var(--paper);
     background: var(--rust);
     cursor: pointer;
@@ -216,7 +215,7 @@ a {
     right: 0;
     min-width: min(24rem, calc(100vw - 2rem));
     border: 1px solid var(--rust-hover);
-    border-radius: 10px;
+    border-radius: var(--bs-border-radius-lg);
     background: var(--paper);
     box-shadow: 0 14px 35px var(--popover-shadow);
     visibility: hidden;
@@ -224,10 +223,6 @@ a {
     transform: translateY(-6px);
     pointer-events: none;
     transition: opacity .18s ease, transform .18s ease, visibility .18s ease;
-}
-
-.cart-popover p {
-    line-height: 1.5;
 }
 
 .cart-popover-title {
@@ -251,17 +246,17 @@ a {
 .home-hero {
     position: relative;
     overflow: hidden;
-    border-radius: 28px;
+    border-radius: var(--bs-border-radius-xxl);
     background: var(--peach);
 }
 
 @media (max-width: 720px) {
     .home-hero {
-        --bs-aspect-ratio: 65%;
+      --bs-aspect-ratio: 65%;
     }
 }
 
-.home-hero>img {
+.home-hero>picture {
     object-fit: cover;
     opacity: .47;
 }
@@ -278,12 +273,10 @@ a {
 
 .home-hero h1 {
     color: var(--green);
-    font-weight: 650;
-    line-height: 1.3;
 }
 
 .home-hero p {
-    color: var(--paper);
+    color: var(--deep-green);
 }
 
 .values .value-card {
@@ -292,7 +285,7 @@ a {
     flex-direction: column;
     justify-content: center;
     gap: 17px;
-    border-radius: 18px;
+    border-radius: var(--bs-border-radius-xl);
     color: var(--deep-green);
     background: var(--values-background);
 }
@@ -321,7 +314,7 @@ a {
     flex-direction: column;
     overflow: hidden;
     border: 1px solid var(--rust);
-    border-radius: 10px;
+    border-radius: var(--bs-border-radius-lg);
     font-family: var(--font-card);
 }
 
@@ -344,22 +337,15 @@ a {
     display: flex;
     justify-content: space-between;
     gap: 8px;
-    line-height: 1.35;
 }
 
 .card-title span {
     display: block;
     color: var(--card-ink);
-    line-height: 1.4;
 }
 
 .card-content {
     color: var(--card-ink);
-    line-height: 1.45;
-}
-
-.card-copy {
-    line-height: 1.55;
 }
 
 .card-actions {
@@ -373,7 +359,7 @@ a {
     display: flex;
     flex-direction: column;
     border: 1px solid var(--control-border);
-    border-radius: 4px;
+    border-radius: var(--bs-border-radius-sm);
     background-color: var(--paper);
 }
 
@@ -393,7 +379,7 @@ a {
 
 .add {
     border: 0;
-    border-radius: 6px;
+    border-radius: var(--bs-border-radius);
     color: var(--paper);
     background: var(--rust);
     cursor: pointer;
@@ -402,7 +388,7 @@ a {
 
 .collection-list {
     border: 1px solid var(--green);
-    border-radius: 8px;
+    border-radius: var(--bs-border-radius-lg);
     justify-content: stretch;
 }
 
@@ -414,7 +400,7 @@ a {
     display: flex;
     flex-direction: column;
     overflow: hidden;
-    border-radius: 7px;
+    border-radius: var(--bs-border-radius);
     color: var(--paper);
     background: var(--green-overlay);
 }
@@ -446,10 +432,6 @@ a {
     object-fit: cover;
 }
 
-.story p {
-    line-height: 1.55;
-}
-
 .story-actions {
     display: flex;
     justify-content: flex-end;
@@ -477,6 +459,18 @@ a {
 .footer-col h3 {
     color: var(--green);
     letter-spacing: 1px;
+}
+
+@media (min-width: 1200px) {
+    .footer-category {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: .5rem .1rem;
+    }
+
+    .footer-category h3 {
+        grid-column: 1 / -1;
+    }
 }
 
 .breadcrumb {
@@ -557,10 +551,6 @@ a {
     border-bottom: 1px solid var(--medium-gray);
 }
 
-.detail-copy {
-    line-height: 1.5;
-}
-
 .option-buttons {
     display: flex;
     gap: 12px;
@@ -589,7 +579,7 @@ a {
 .field input,
 .field select {
     border: 1px solid var(--form-border);
-    border-radius: 5px;
+    border-radius: var(--bs-border-radius);
 }
 
 .checkline {
@@ -613,14 +603,14 @@ a {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    border-radius: 3px;
+    border-radius: var(--bs-border-radius-sm);
     color: var(--paper);
 }
 
 .summary {
     align-self: start;
     border: 1px solid var(--rust);
-    border-radius: 8px;
+    border-radius: var(--bs-border-radius-lg);
 }
 
 .summary-item {
@@ -646,7 +636,7 @@ a {
 }
 
 .policy-hero {
-    border-radius: 30px;
+    border-radius: var(--bs-border-radius-xxl);
     background: var(--light-gray);
     text-align: center;
 }
@@ -660,12 +650,8 @@ a {
     font-weight: 680;
 }
 
-.policy-aside {
-    line-height: 1.5;
-}
-
 .gift-box {
-    border-radius: 10px;
+    border-radius: var(--bs-border-radius-lg);
     background: var(--gift-box-background);
 }
 
@@ -675,10 +661,6 @@ a {
 
 .policy-content h2 {
     color: var(--green);
-}
-
-.policy-content p {
-    line-height: 1.55;
 }
 
 .step-card {
@@ -692,7 +674,7 @@ a {
     flex-direction: column;
     justify-content: space-between;
     gap: 15px;
-    border-radius: 18px;
+    border-radius: var(--bs-border-radius-xl);
     color: var(--paper);
     background: var(--green);
 }
@@ -738,7 +720,7 @@ main {
 .checkout .field input,
 .checkout .field select {
     border-color: var(--form-border-strong);
-    border-radius: 8px;
+    border-radius: var(--bs-border-radius-lg);
     background: var(--field-background);
 }
 
@@ -787,7 +769,7 @@ main {
 
 .payment-icons .mastercard {
     border: 1px solid var(--payment-border);
-    border-radius: 7px;
+    border-radius: var(--bs-border-radius);
 }
 
 .payment-icons .discover {
@@ -809,13 +791,13 @@ main {
 
 .promo input {
     border: 1px solid var(--form-border-strong);
-    border-radius: 5px;
+    border-radius: var(--bs-border-radius);
 }
 
 .promo button {
     min-width: 6rem;
     border: 1px solid var(--rust);
-    border-radius: 8px;
+    border-radius: var(--bs-border-radius-lg);
     background: var(--peach);
 }
 
@@ -824,7 +806,7 @@ main {
     right: 0;
     bottom: 2px;
     left: 0;
-    border-radius: 2px;
+    border-radius: var(--bs-border-radius-sm);
     border-bottom: 2px solid var(--rust);
     content: "";
     transform: scaleX(0);
@@ -876,7 +858,7 @@ main {
     width: 100%;
     height: auto;
     aspect-ratio: 1;
-    border-radius: 5px;
+    border-radius: var(--bs-border-radius);
     object-fit: contain;
     background: var(--peach);
 }
@@ -934,35 +916,6 @@ main {
     border-top: 1px solid var(--divider);
 }
 
-/* Product detail page readability */
-.product-overview .detail-head h1 {
-    line-height: 1.25;
-}
-
-.product-overview .detail-head small {
-    line-height: 1.5;
-}
-
-.product-overview .detail-price {
-    line-height: 1.35;
-}
-
-.product-overview .detail-tabs {
-    line-height: 1.4;
-}
-
-.product-overview .detail-copy {
-    line-height: 1.6;
-}
-
-.product-overview .options {
-    line-height: 1.45;
-}
-
-.product-overview .detail-buy {
-    line-height: 1.5;
-}
-
 @media (min-width: 721px) {
     .site-header {
         flex-wrap: nowrap;
@@ -1000,7 +953,7 @@ main {
     }
 
     .home-hero {
-        border-radius: 48px;
+        border-radius: var(--bs-border-radius-xxl);
     }
 
     .detail-tabs {
@@ -1008,7 +961,7 @@ main {
     }
 
     .policy-hero {
-        border-radius: 50px;
+        border-radius: var(--bs-border-radius-xxl);
     }
 
     .order-help {
@@ -1028,6 +981,18 @@ main {
     .checkout .payment-icons {
         flex-wrap: nowrap;
         gap: 34px;
+    }
+}
+
+@media (max-width: 767.98px) {
+    .footer-other {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: .5rem 1rem;
+    }
+
+    .footer-other h3 {
+        grid-column: 1 / -1;
     }
 }
 

@@ -36,10 +36,15 @@
   <main>
     <!-- hero -->
     <section class="home-hero my-3 mx-3 my-md-4 mx-md-5 ratio ratio-21x9 w-auto">
-      <img src="/img/hero.jpg" alt="A paper and fibre artisan's work table">
+      <picture>
+        <source srcset="/img/hero.avif" type="image/avif" />
+        <source srcset="/img/hero.webp" type="image/webp" />
+        <!-- <img src="image.jpg" alt="Image" width="1200" height="800" /> -->
+        <img class="w-100 h-100 object-fit-cover" src="/img/hero.jpg" alt="A paper and fibre artisan's work table">
+      </picture>    
       <div class="py-8">
-        <h1 class="fs-1">Made By Hand<br>One Piece At A Time</h1>
-        <p class="fs-5 mt-2 mb-4">a thoughtful gift for a special occasion</p>
+        <h1 class="fs-1 fw-bold">Made By Hand<br>One Piece At A Time</h1>
+        <p class="fs-5 ls-wider mt-2 mb-4">a thoughtful gift for a special occasion</p>
         <a class="button py-2 px-4" href="#collections">Shop Our Collections</a>
       </div>
     </section>
