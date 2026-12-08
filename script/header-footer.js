@@ -85,7 +85,7 @@ const footer = `<footer class="site-footer py-5 px-3 px-md-5">
       <div class="footer-col col-4 col-md-3 pt-4">
         <h3 class="fs-6 m-0 mb-2">LINK</h3>
         <a href="#">Check Order Status</a>
-        <a href="${inItemsFolder ? "../shipping.html" : "shipping.html"}">Shipping &amp; Returns</a>
+        <a href="${inItemsFolder ? "../shipping-return-policy.html" : "shipping-return-policy.html"}">Shipping &amp; Returns</a>
         <a href="#">Track Your Package</a>
         <a href="#">Testimonial</a>
       </div>

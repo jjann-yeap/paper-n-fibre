@@ -712,6 +712,16 @@ main {
 }
 
 /* Checkout layout */
+
+/* boostrap adjust between 0 (invisible) and 1 (fully opaque) */
+.form-control::placeholder {
+  opacity: 0.4; 
+}
+
+.faded-placeholder::placeholder {
+  opacity: 0.3;
+}
+
 .checkout .checkout-form h1 {
     letter-spacing: -.6px;
 }

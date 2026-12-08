@@ -26,7 +26,7 @@ A responsive, multi-page storefront showcasing handmade craft products.
 ├── category_crepe-flower.html
 ├── category_origami.html
 ├── checkout.html
-├── shipping.html
+├── shipping-return-policy.html
 ├── items/
 │   └── amigurumi-koala.html
 ├── css/

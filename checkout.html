@@ -45,69 +45,176 @@
       </nav>
 
       <!-- checkout form -->
-      <form class="checkout-grid row g-4 m-0">
-        <div class="checkout-form col-12 col-md-7 order-2 order-md-1">
+      <form class="checkout-grid row g-5 m-0">
+        
+        <!-- left column -->
+        <div class="checkout-form col-12 col-md-7 order-2 order-md-1">  
+          <!-- page title -->
           <h1 class="fs-2 m-0 mb-4">Checkout</h1>
-          <h2 class="fs-4 mt-4 mb-2 mx-0">Email <em class="fs-6">*</em></h2>
-          <div class="field-grid row g-2 mt-0">
-            <label class="field small col-12"><input type="email" placeholder="Your email address" required class="py-2 px-3 form-control"></label>
-          </div>
-          <label class="checkline small my-2"><input type="checkbox" class="form-check-input"> Email me about new items</label>
-
-          <h2 class="fs-4 mt-4 mb-2 mx-0">Shipping address</h2>
-          <div class="field-grid row g-2 mt-0">
-            <label class="field small col-12 col-sm-6"><span>First name *</span><input placeholder="First name" class="py-2 px-3 form-control"></label>
-            <label class="field small col-12 col-sm-6"><span>Last name *</span><input placeholder="Last name" class="py-2 px-3 form-control"></label>
-            <label class="field small col-12"><span>Address 1 *</span><input placeholder="Street address" class="py-2 px-3 form-control"></label>
-            <label class="field small col-12"><span>Address 2 *</span><input placeholder="Street address" class="py-2 px-3 form-control"></label>
-            <label class="field small col-12 col-sm-6"><span>City *</span><input placeholder="City" class="py-2 px-3 form-control"></label>
-            <label class="field small col-12 col-sm-6"><span>State *</span><select class="py-2 px-3 form-select"><option>State</option></select></label>
-            <label class="field small col-12 col-sm-6"><span>Postal code *</span><input placeholder="ZIP" class="py-2 px-3 form-control"></label>
-            <label class="field small col-12 col-sm-6"><span>Country *</span><select class="py-2 px-3 form-select"><option>Country</option></select></label>
-          </div>
-
-          <div class="billing-title mt-1">
-            <h2 class="fs-4 mt-4 mb-2 mx-0">Billing address</h2>
-            <label class="checkline small my-2"><input type="checkbox" data-same-billing class="form-check-input"> Same as shipping address</label>
-          </div>
-          <div data-billing>
+          
+          <!-- contact -->
+          <div class="my-md-3">
+            <h2 class="fs-5 mt-4 mb-2 mx-0">Email <em class="fs-6">*</em></h2>
             <div class="field-grid row g-2 mt-0">
-              <label class="field small col-12 col-sm-6"><span>First name *</span><input placeholder="First name" class="py-2 px-3 form-control"></label>
-              <label class="field small col-12 col-sm-6"><span>Last name *</span><input placeholder="Last name" class="py-2 px-3 form-control"></label>
-              <label class="field small col-12"><span>Address 1 *</span><input placeholder="Street address" class="py-2 px-3 form-control"></label>
-              <label class="field small col-12"><span>Address 2 *</span><input placeholder="Street address" class="py-2 px-3 form-control"></label>
-              <label class="field small col-12 col-sm-6"><span>City *</span><input placeholder="City" class="py-2 px-3 form-control"></label>
-              <label class="field small col-12 col-sm-6"><span>State *</span><select class="py-2 px-3 form-select"><option>State</option></select></label>
-              <label class="field small col-12 col-sm-6"><span>Postal code *</span><input placeholder="ZIP" class="py-2 px-3 form-control"></label>
-              <label class="field small col-12 col-sm-6"><span>Country *</span><select class="py-2 px-3 form-select"><option>Country</option></select></label>
+              <label class="field small col-12">
+                <input type="email" placeholder="Your email address" required class="py-2 px-3 form-control">
+              </label>
+            </div>
+            <label class="checkline small my-2">
+              <input type="checkbox" class="form-check-input border-primary"> Email me about new items
+            </label>
+          </div> 
+          
+
+          <!-- shipping address -->
+          <div class="my-md-3">
+            <h2 class="fs-5 mt-4 mb-2 mx-0">Shipping address</h2>
+            <div class="field-grid row g-2 mt-0">
+              <label class="field small col-12 col-sm-6">
+                <span>First name <em class="fs-6">*</em></span>
+                <input placeholder="First name" class="py-2 px-3 form-control" required>
+              </label>
+              <label class="field small col-12 col-sm-6">
+                <span>Last name <em class="fs-6">*</em></span>
+                <input placeholder="Last name" class="py-2 px-3 form-control" required>
+              </label>
+              <label class="field small col-12">
+                <span>Address 1 <em class="fs-6">*</em></span>
+                <input placeholder="Street address" class="py-2 px-3 form-control" required>
+              </label>
+              <label class="field small col-12">
+                <span>Address 2</span>
+                <input placeholder="Street address" class="py-2 px-3 form-control">
+              </label>
+              <label class="field small col-12 col-sm-6">
+                <span>City <em class="fs-6">*</em></span>
+                <input placeholder="City" class="py-2 px-3 form-control" required>
+              </label>
+              <label class="field small col-12 col-sm-6">
+                <span>State <em class="fs-6">*</em></span>
+                <select class="py-2 px-3 form-select" required>
+                  <option>State</option>
+                </select>
+              </label>
+              <label class="field small col-12 col-sm-6">
+                <span>Postal code <em class="fs-6">*</em></span>
+                <input placeholder="ZIP" class="py-2 px-3 form-control" required>
+              </label>
+              <label class="field small col-12 col-sm-6">
+                <span>Country <em class="fs-6">*</em></span>
+                <select class="py-2 px-3 form-select" required>
+                  <option>Country</option>
+                </select>
+              </label>
             </div>
           </div>
+          
 
-          <h2 class="fs-4 mt-4 mb-2 mx-0">Shipping options</h2>
-          <label class="shipping-choice small p-2"><span><input type="radio" name="ship" checked class="me-2 form-check-input"> Standard · 7 days</span><span>$6.99</span></label>
-          <label class="shipping-choice small p-2"><span><input type="radio" name="ship" class="me-2 form-check-input"> Express · 2 days</span><span>$13.99</span></label>
+          <!-- billing address -->
+          <div class="my-md-3">
+            <div class="billing-title mb-0">
+              <h2 class="fs-5 mt-4 mb-2 mx-0">Billing address</h2>
+              <label class="checkline small my-2">
+                <input type="checkbox" data-same-billing class="form-check-input border-primary"> Same as shipping address
+              </label>
+            </div>
+            <div data-billing>
+              <div class="field-grid row g-2 mt-0">
+                <label class="field small col-12 col-sm-6">
+                  <span>First name <em class="fs-6">*</em></span>
+                  <input placeholder="First name" class="py-2 px-3 form-control" required>
+                </label>
+                <label class="field small col-12 col-sm-6">
+                  <span>Last name <em class="fs-6">*</em></span>
+                  <input placeholder="Last name" class="py-2 px-3 form-control" required>
+                </label>
+                <label class="field small col-12">
+                  <span>Address 1 <em class="fs-6">*</em></span>
+                  <input placeholder="Street address" class="py-2 px-3 form-control" required>
+                </label>
+                <label class="field small col-12">
+                  <span>Address 2</span>
+                  <input placeholder="Street address" class="py-2 px-3 form-control">
+                </label>
+                <label class="field small col-12 col-sm-6">
+                  <span>City <em class="fs-6">*</em></span>
+                  <input placeholder="City" class="py-2 px-3 form-control" required>
+                </label>
+                <label class="field small col-12 col-sm-6">
+                  <span>State <em class="fs-6">*</em></span>
+                  <select class="py-2 px-3 form-select">
+                    <option>State</option>
+                  </select>
+                </label>
+                <label class="field small col-12 col-sm-6">
+                  <span>Postal code <em class="fs-6">*</em></span>
+                  <input placeholder="ZIP" class="py-2 px-3 form-control">
+                </label>
+                <label class="field small col-12 col-sm-6">
+                  <span>Country <em class="fs-6">*</em></span>
+                  <select class="py-2 px-3 form-select">
+                    <option>Country</option>
+                  </select>
+                </label>
+              </div>
+            </div>
+          </div>
+          
 
-          <div class="payment-title mt-2">
-            <h2 class="fs-4 mt-3 mb-2 mx-0">Payment</h2>
+          <!-- shipping -->
+          <div class="my-md-3">
+            <h2 class="fs-5 mt-4 mb-2 mx-0">Shipping options</h2>
+            <label class="shipping-choice small p-2">
+              <span><input type="radio" name="ship" checked class="me-2 form-check-input border-primary"> Standard · 7 days</span>
+              <span>$6.99</span>
+            </label>
+            <label class="shipping-choice small p-2">
+              <span><input type="radio" name="ship" class="me-2 form-check-input border-primary"> Express · 2 days</span>
+              <span>$13.99</span>
+            </label>
+          </div>
+          
+          <!-- payment -->
+          <div class="payment-title my-md-3">
+            <!-- title + card type -->
+            <h2 class="fs-5 mt-3 mb-2 mx-0">Payment</h2>
             <div class="payment-icons m-0" aria-label="Payment type">
               <label>
-                <input type="radio" name="payment" checked class="form-check-input">
+                <input type="radio" name="payment" checked class="form-check-input border-primary">
                 <span class="visa py-1"><img src="/img/payment/visa.svg" alt="Visa" class="mw-100 mh-100"></span>
                 <span class="mastercard py-1 w-auto"><img src="/img/payment/mastercard.svg" alt="Mastercard" class="mw-100 mh-100"></span>
                 <span class="amex py-1"><img src="/img/payment/amex.svg" alt="American Express" class="mw-100 mh-100"></span>
-                <span class="discover py-1 w-auto"><img src="/img/payment/discover.svg" alt="Discover" class="mw-100 mh-100"></span>
               </label>
-              <label><input type="radio" name="payment" class="form-check-input"><span class="paypal-mark small py-1"><img src="/img/payment/paypal.svg" alt="" class="mw-100 mh-100 w-auto"><b>PayPal</b></span></label>
+              <label>
+                <input type="radio" name="payment" class="form-check-input border-primary">
+                <span class="paypal-mark small py-1">
+                  <img src="/img/payment/paypal.svg" alt="" class="mw-100 mh-100 w-auto"><b>PayPal</b>
+                </span>
+              </label>
             </div>
           </div>
+
+          <!--  card info -->
           <div class="card-fields row g-2 mt-0">
-            <label class="field small card-number col-12 col-md-8"><span>Card number *</span><input placeholder="xxxx-xxxx-xxxx" class="py-2 px-3 form-control"></label>
-            <label class="field small col-6 col-md-2"><span>Exp *</span><input placeholder="MM/YY" class="py-2 px-3 form-control"></label>
-            <label class="field small col-6 col-md-2"><span>CVC *</span><input placeholder="CVC" class="py-2 px-3 form-control"></label>
-            <label class="field small card-name col-12"><span>Name on Card *</span><input placeholder="name" class="py-2 px-3 form-control"></label>
+            <label class="field small card-number col-12 col-md-8">
+              <span>Card number <em class="fs-6">*</em></span>
+              <input placeholder="xxxx-xxxx-xxxx" class="py-2 px-3 form-control" required>
+            </label>
+            <label class="field small col-6 col-md-2">
+              <span>Exp <em class="fs-6">*</em></span>
+              <input placeholder="MM/YY" class="py-2 px-3 form-control" required>
+            </label>
+            <label class="field small col-6 col-md-2">
+              <span>CVC <em class="fs-6">*</em></span>
+              <input placeholder="CVC" class="py-2 px-3 form-control" required>
+            </label>
+            <label class="field small card-name col-12">
+              <span>Name on Card <em class="fs-6">*</em></span>
+              <input placeholder="name" class="py-2 px-3 form-control" required>
+            </label>
           </div>
-          <button class="button place-order py-2 px-4 w-100">Place order</button>
-          <p class="confirmation small mt-2">Made to order · you will receive an email confirmation</p>
+          <button class="button place-order py-2 px-4 w-100 mt-md-4">Place order</button>
+          <p class="confirmation small mt-2">Made to order · you will receive an email confirmation when we ship</p>
         </div>
 
         <aside class="summary small col-12 col-md-5 order-1 order-md-2 p-4 mt-0 mt-md-5 h-auto">
