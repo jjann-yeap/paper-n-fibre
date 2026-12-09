@@ -649,8 +649,8 @@ main {
 #collectionAccordion {
   --bs-accordion-bg: transparent;
   --bs-accordion-color: inherit;
-  --bs-accordion-btn-bg: var(--earth-100);
-  --bs-accordion-active-bg: var(--gray-150);
+  --bs-accordion-btn-bg: var(--paper-overlay);
+  --bs-accordion-active-bg: var(--peach-200);
   --bs-accordion-active-color: var(--rust-700);
   --bs-accordion-btn-focus-box-shadow: none;
   --bs-accordion-border-color: var(--peach-200);
