@@ -26,6 +26,7 @@
   <!-- javascript -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
   <script src="script/header-footer.js" defer></script>
+  <script src="script/order.js" defer></script>
 </head>
 
 <body>
@@ -41,13 +42,13 @@
       <nav aria-label="breadcrumb">
         <ol class="breadcrumb small mb-4">
           <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item active" aria-current="page">Needle felt</li>
+          <li class="breadcrumb-item active" aria-current="page">Needle Felt</li>
         </ol>
       </nav>
       
       <!-- page title -->
       <div class="catalog-head">
-        <h1 class="fs-3 m-0 mb-1">Needle-felt</h1>
+        <h1 class="fs-3 m-0 mb-1">Needle Felt</h1>
         <p class="m-0">Soft wool. Small wonders. Little keepsakes, lovingly shaped by hand.</p>
       </div>
 
@@ -102,29 +103,58 @@
 
             <!-- item 1 -->
             <div class="col-12 col-md-6 col-lg-4">
-              <article class="card h-100">
+              <article class="card overflow-hidden rounded-3 h-100">
                 <a class="card-media ratio ratio-4x3" href="#">
                   <img src="/img/needle-felt/bunny3.png" alt="Bunny" class="w-100 h-100">
                 </a>
                 <div class="card-body p-3">
                   <div class="card-title">
-                    <div><h5 class="fs-6 mb-0">Bunny</h5><span class="small">Needle-felt</span></div>
-                    <div><small>starting</small><br>$28.00</div>
+                    <div><h5 class="fs-6 mb-0">Bunny</h5><span class="small">Needle Felt</span></div>
+                    <div>
+                      <small>starting</small>
+                      <p class="price-value mb-0">$28.00</p>
+                    </div>
                   </div>
                   <div class="card-copy fs-6 mb-2">
                     <p class="m-0 mb-2">Material: Felt, Wool</p>
                     <p class="m-0 mb-2">Description: Floppy ears, rosy cheeks and a little cotton-soft tail.</p>
                   </div>
+
+                  <!-- Color & Size Choices -->
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    
+                    <!-- Color options -->
+                    <div class="card-actions" data-group="color">
+                      <span class="d-block fs-7 mb-2">Color</span>
+                      <div class="d-flex align-items-center gap-3">
+                        <button type="button" class="color-swatch swatch-gray rounded-circle border-0 p-0 active" data-value="gray" aria-label="Gray"></button>
+                        <button type="button" class="color-swatch swatch-brown rounded-circle border-0 p-0" data-value="brown" aria-label="Brown"></button>
+                        <button type="button" class="color-swatch swatch-cream rounded-circle border p-0" data-value="cream" aria-label="Cream"></button>
+                      </div>
+                    </div>
+
+                    <!-- Size options -->
+                    <div class="card-actions" data-group="size">
+                      <span class="d-block fs-7 mb-2">Size</span>
+                      <div class="d-flex align-items-center gap-2" role="group" aria-label="Size selection">
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm active" data-value="small">S</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="medium">M</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="large">L</button>
+                      </div>
+                    </div>
+
+                  </div>
+
                   <div class="card-actions mt-auto">
-                    <label class="qty py-0 px-1 small w-25">
-                      <span class="px-1">Quantity</span>
-                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                    <label class="qty d-flex flex-column rounded-1 py-0 px-1 small w-25">
+                      <span class="d-inline-flex align-self-start px-1">Quantity</span>
+                      <select class="form-select form-select-sm m-0 py-0 ps-2 pe-4 w-100 border-0 bg-transparent shadow-none">
                         <option>1</option>
                         <option>2</option>
                         <option>3</option>
                       </select>
                     </label>
-                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                    <button class="add border-0 rounded fw-medium small py-2 px-3" data-add>Add to Cart</button>
                   </div>
                 </div>
               </article>
@@ -132,29 +162,58 @@
 
             <!-- item 2 -->
             <div class="col-12 col-md-6 col-lg-4">
-              <article class="card h-100">
+              <article class="card overflow-hidden rounded-3 h-100">
                 <a class="card-media ratio ratio-4x3" href="items/needle-felt-fox.html">
                   <img src="/img/needle-felt/fox-autumn.png" alt="Fox" class="w-100 h-100">
                 </a>
                 <div class="card-body p-3">
                   <div class="card-title">
-                    <div><h5 class="fs-6 mb-0">Fox</h5><span class="small">Needle-felt</span></div>
-                    <div><small>starting</small><br>$32.00</div>
+                    <div><h5 class="fs-6 mb-0">Fox</h5><span class="small">Needle Felt</span></div>
+                    <div>
+                      <small>starting</small>
+                      <p class="price-value mb-0">$32.00</p>
+                    </div>
                   </div>
                   <div class="card-copy fs-6 mb-2">
                     <p class="m-0 mb-2">Material: Felt, Wool</p>
                     <p class="m-0 mb-2">Description: A woodland friend with a snowy chest and a soft, bushy tail.</p>
                   </div>
+
+                  <!-- Color & Size Choices -->
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    
+                    <!-- Color options -->
+                    <div class="card-actions" data-group="color">
+                      <span class="d-block fs-7 mb-2">Color</span>
+                      <div class="d-flex align-items-center gap-3">
+                        <button type="button" class="color-swatch swatch-gray rounded-circle border-0 p-0 active" data-value="gray" aria-label="Gray"></button>
+                        <button type="button" class="color-swatch swatch-brown rounded-circle border-0 p-0" data-value="brown" aria-label="Brown"></button>
+                        <button type="button" class="color-swatch swatch-cream rounded-circle border p-0" data-value="cream" aria-label="Cream"></button>
+                      </div>
+                    </div>
+
+                    <!-- Size options -->
+                    <div class="card-actions" data-group="size">
+                      <span class="d-block fs-7 mb-2">Size</span>
+                      <div class="d-flex align-items-center gap-2" role="group" aria-label="Size selection">
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm active" data-value="small">S</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="medium">M</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="large">L</button>
+                      </div>
+                    </div>
+
+                  </div>
+
                   <div class="card-actions mt-auto">
-                    <label class="qty py-0 px-1 small w-25">
-                      <span class="px-1">Quantity</span>
-                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                    <label class="qty d-flex flex-column rounded-1 py-0 px-1 small w-25">
+                      <span class="d-inline-flex align-self-start px-1">Quantity</span>
+                      <select class="form-select form-select-sm m-0 py-0 ps-2 pe-4 w-100 border-0 bg-transparent shadow-none">
                         <option>1</option>
                         <option>2</option>
                         <option>3</option>
                       </select>
                     </label>
-                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                    <button class="add border-0 rounded fw-medium small py-2 px-3" data-add>Add to Cart</button>
                   </div>
                 </div>
               </article>
@@ -162,29 +221,58 @@
 
             <!-- item 3 -->
             <div class="col-12 col-md-6 col-lg-4">
-              <article class="card h-100">
+              <article class="card overflow-hidden rounded-3 h-100">
                 <a class="card-media ratio ratio-4x3" href="#">
                   <img src="/img/needle-felt/hedgehog.png" alt="Hedgehog" class="w-100 h-100">
                 </a>
                 <div class="card-body p-3">
                   <div class="card-title">
-                    <div><h5 class="fs-6 mb-0">Hedgehog</h5><span class="small">Needle-felt</span></div>
-                    <div><small>starting</small><br>$30.00</div>
+                    <div><h5 class="fs-6 mb-0">Hedgehog</h5><span class="small">Needle Felt</span></div>
+                    <div>
+                      <small>starting</small>
+                      <p class="price-value mb-0">$30.00</p>
+                    </div>
                   </div>
                   <div class="card-copy fs-6 mb-2">
                     <p class="m-0 mb-2">Material: Felt, Wool</p>
                     <p class="m-0 mb-2">Description: A tiny woodland wanderer with a fuzzy coat and a curious nose.</p>
                   </div>
+
+                  <!-- Color & Size Choices -->
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    
+                    <!-- Color options -->
+                    <div class="card-actions" data-group="color">
+                      <span class="d-block fs-7 mb-2">Color</span>
+                      <div class="d-flex align-items-center gap-3">
+                        <button type="button" class="color-swatch swatch-gray rounded-circle border-0 p-0 active" data-value="gray" aria-label="Gray"></button>
+                        <button type="button" class="color-swatch swatch-brown rounded-circle border-0 p-0" data-value="brown" aria-label="Brown"></button>
+                        <button type="button" class="color-swatch swatch-cream rounded-circle border p-0" data-value="cream" aria-label="Cream"></button>
+                      </div>
+                    </div>
+
+                    <!-- Size options -->
+                    <div class="card-actions" data-group="size">
+                      <span class="d-block fs-7 mb-2">Size</span>
+                      <div class="d-flex align-items-center gap-2" role="group" aria-label="Size selection">
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm active" data-value="small">S</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="medium">M</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="large">L</button>
+                      </div>
+                    </div>
+
+                  </div>
+
                   <div class="card-actions mt-auto">
-                    <label class="qty py-0 px-1 small w-25">
-                      <span class="px-1">Quantity</span>
-                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                    <label class="qty d-flex flex-column rounded-1 py-0 px-1 small w-25">
+                      <span class="d-inline-flex align-self-start px-1">Quantity</span>
+                      <select class="form-select form-select-sm m-0 py-0 ps-2 pe-4 w-100 border-0 bg-transparent shadow-none">
                         <option>1</option>
                         <option>2</option>
                         <option>3</option>
                       </select>
                     </label>
-                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                    <button class="add border-0 rounded fw-medium small py-2 px-3" data-add>Add to Cart</button>
                   </div>
                 </div>
               </article>
@@ -192,29 +280,58 @@
 
             <!-- item 4 -->
             <div class="col-12 col-md-6 col-lg-4">
-              <article class="card h-100">
+              <article class="card overflow-hidden rounded-3 h-100">
                 <a class="card-media ratio ratio-4x3" href="#">
                   <img src="/img/needle-felt/mouse-lantern.png" alt="Mouse" class="w-100 h-100">
                 </a>
                 <div class="card-body p-3">
                   <div class="card-title">
-                    <div><h5 class="fs-6 mb-0">Mouse</h5><span class="small">Needle-felt</span></div>
-                    <div><small>starting</small><br>$30.00</div>
+                    <div><h5 class="fs-6 mb-0">Mouse</h5><span class="small">Needle Felt</span></div>
+                    <div>
+                      <small>starting</small>
+                      <p class="price-value mb-0">$30.00</p>
+                    </div>
                   </div>
                   <div class="card-copy fs-6 mb-2">
                     <p class="m-0 mb-2">Material: Felt, Wool</p>
-                    <p class="m-0 mb-2">Description: A forest traveler with oversized round ears, and a twitching pink nose.</p>
+                    <p class="m-0 mb-2">Description: A forest traveler with round ears, and a twitching nose.</p>
                   </div>
+
+                  <!-- Color & Size Choices -->
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    
+                    <!-- Color options -->
+                    <div class="card-actions" data-group="color">
+                      <span class="d-block fs-7 mb-2">Color</span>
+                      <div class="d-flex align-items-center gap-3">
+                        <button type="button" class="color-swatch swatch-gray rounded-circle border-0 p-0 active" data-value="gray" aria-label="Gray"></button>
+                        <button type="button" class="color-swatch swatch-brown rounded-circle border-0 p-0" data-value="brown" aria-label="Brown"></button>
+                        <button type="button" class="color-swatch swatch-cream rounded-circle border p-0" data-value="cream" aria-label="Cream"></button>
+                      </div>
+                    </div>
+
+                    <!-- Size options -->
+                    <div class="card-actions" data-group="size">
+                      <span class="d-block fs-7 mb-2">Size</span>
+                      <div class="d-flex align-items-center gap-2" role="group" aria-label="Size selection">
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm active" data-value="small">S</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="medium">M</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="large">L</button>
+                      </div>
+                    </div>
+
+                  </div>
+
                   <div class="card-actions mt-auto">
-                    <label class="qty py-0 px-1 small w-25">
-                      <span class="px-1">Quantity</span>
-                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                    <label class="qty d-flex flex-column rounded-1 py-0 px-1 small w-25">
+                      <span class="d-inline-flex align-self-start px-1">Quantity</span>
+                      <select class="form-select form-select-sm m-0 py-0 ps-2 pe-4 w-100 border-0 bg-transparent shadow-none">
                         <option>1</option>
                         <option>2</option>
                         <option>3</option>
                       </select>
                     </label>
-                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                    <button class="add border-0 rounded fw-medium small py-2 px-3" data-add>Add to Cart</button>
                   </div>
                 </div>
               </article>
@@ -222,29 +339,58 @@
 
             <!-- item 5 -->
             <div class="col-12 col-md-6 col-lg-4">
-              <article class="card h-100">
+              <article class="card overflow-hidden rounded-3 h-100">
                 <a class="card-media ratio ratio-4x3" href="#">
                   <img src="/img/needle-felt/owl1.png" alt="Owl" class="w-100 h-100">
                 </a>
                 <div class="card-body p-3">
                   <div class="card-title">
-                    <div><h5 class="fs-6 mb-0">Owl</h5><span class="small">Needle-felt</span></div>
-                    <div><small>starting</small><br>$35.00</div>
+                    <div><h5 class="fs-6 mb-0">Owl</h5><span class="small">Needle Felt</span></div>
+                    <div>
+                      <small>starting</small>
+                      <p class="price-value mb-0">$35.00</p>
+                    </div>
                   </div>
                   <div class="card-copy fs-6 mb-2">
                     <p class="m-0 mb-2">Material: Felt, Wool</p>
                     <p class="m-0 mb-2">Description: A wise little owl with a speckled chest and bright, round eyes.</p>
                   </div>
+
+                  <!-- Color & Size Choices -->
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    
+                    <!-- Color options -->
+                    <div class="card-actions" data-group="color">
+                      <span class="d-block fs-7 mb-2">Color</span>
+                      <div class="d-flex align-items-center gap-3">
+                        <button type="button" class="color-swatch swatch-gray rounded-circle border-0 p-0 active" data-value="gray" aria-label="Gray"></button>
+                        <button type="button" class="color-swatch swatch-brown rounded-circle border-0 p-0" data-value="brown" aria-label="Brown"></button>
+                        <button type="button" class="color-swatch swatch-cream rounded-circle border p-0" data-value="cream" aria-label="Cream"></button>
+                      </div>
+                    </div>
+
+                    <!-- Size options -->
+                    <div class="card-actions" data-group="size">
+                      <span class="d-block fs-7 mb-2">Size</span>
+                      <div class="d-flex align-items-center gap-2" role="group" aria-label="Size selection">
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm active" data-value="small">S</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="medium">M</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="large">L</button>
+                      </div>
+                    </div>
+
+                  </div>
+
                   <div class="card-actions mt-auto">
-                    <label class="qty py-0 px-1 small w-25">
-                      <span class="px-1">Quantity</span>
-                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                    <label class="qty d-flex flex-column rounded-1 py-0 px-1 small w-25">
+                      <span class="d-inline-flex align-self-start px-1">Quantity</span>
+                      <select class="form-select form-select-sm m-0 py-0 ps-2 pe-4 w-100 border-0 bg-transparent shadow-none">
                         <option>1</option>
                         <option>2</option>
                         <option>3</option>
                       </select>
                     </label>
-                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                    <button class="add border-0 rounded fw-medium small py-2 px-3" data-add>Add to Cart</button>
                   </div>
                 </div>
               </article>
@@ -252,29 +398,58 @@
 
             <!-- item 6 -->
             <div class="col-12 col-md-6 col-lg-4">
-              <article class="card h-100">
+              <article class="card overflow-hidden rounded-3 h-100">
                 <a class="card-media ratio ratio-4x3" href="#">
                   <img src="/img/needle-felt/penguin.png" alt="Penguin" class="w-100 h-100">
                 </a>
                 <div class="card-body p-3">
                   <div class="card-title">
-                    <div><h5 class="fs-6 mb-0">Penguin</h5><span class="small">Needle-felt</span></div>
-                    <div><small>starting</small><br>$36.00</div>
+                    <div><h5 class="fs-6 mb-0">Penguin</h5><span class="small">Needle Felt</span></div>
+                    <div>
+                      <small>starting</small>
+                      <p class="price-value mb-0">$36.00</p>
+                    </div>
                   </div>
                   <div class="card-copy fs-6 mb-2">
                     <p class="m-0 mb-2">Material: Felt, Wool</p>
                     <p class="m-0 mb-2">Description: A pocket-sized penguin with a snowy belly and sunny feet.</p>
                   </div>
+
+                  <!-- Color & Size Choices -->
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    
+                    <!-- Color options -->
+                    <div class="card-actions" data-group="color">
+                      <span class="d-block fs-7 mb-2">Color</span>
+                      <div class="d-flex align-items-center gap-3">
+                        <button type="button" class="color-swatch swatch-gray rounded-circle border-0 p-0 active" data-value="gray" aria-label="Gray"></button>
+                        <button type="button" class="color-swatch swatch-brown rounded-circle border-0 p-0" data-value="brown" aria-label="Brown"></button>
+                        <button type="button" class="color-swatch swatch-cream rounded-circle border p-0" data-value="cream" aria-label="Cream"></button>
+                      </div>
+                    </div>
+
+                    <!-- Size options -->
+                    <div class="card-actions" data-group="size">
+                      <span class="d-block fs-7 mb-2">Size</span>
+                      <div class="d-flex align-items-center gap-2" role="group" aria-label="Size selection">
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm active" data-value="small">S</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="medium">M</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="large">L</button>
+                      </div>
+                    </div>
+
+                  </div>
+
                   <div class="card-actions mt-auto">
-                    <label class="qty py-0 px-1 small w-25">
-                      <span class="px-1">Quantity</span>
-                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                    <label class="qty d-flex flex-column rounded-1 py-0 px-1 small w-25">
+                      <span class="d-inline-flex align-self-start px-1">Quantity</span>
+                      <select class="form-select form-select-sm m-0 py-0 ps-2 pe-4 w-100 border-0 bg-transparent shadow-none">
                         <option>1</option>
                         <option>2</option>
                         <option>3</option>
                       </select>
                     </label>
-                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                    <button class="add border-0 rounded fw-medium small py-2 px-3" data-add>Add to Cart</button>
                   </div>
                 </div>
               </article>
@@ -282,29 +457,58 @@
 
             <!-- item 7 -->
             <div class="col-12 col-md-6 col-lg-4">
-              <article class="card h-100">
+              <article class="card overflow-hidden rounded-3 h-100">
                 <a class="card-media ratio ratio-4x3" href="#">
                   <img src="/img/needle-felt/pig1.png" alt="Pig" class="w-100 h-100">
                 </a>
                 <div class="card-body p-3">
                   <div class="card-title">
-                    <div><h5 class="fs-6 mb-0">Pig</h5><span class="small">Needle-felt</span></div>
-                    <div><small>starting</small><br>$28.00</div>
+                    <div><h5 class="fs-6 mb-0">Pig</h5><span class="small">Needle Felt</span></div>
+                    <div>
+                      <small>starting</small>
+                      <p class="price-value mb-0">$28.00</p>
+                    </div>
                   </div>
                   <div class="card-copy fs-6 mb-2">
                     <p class="m-0 mb-2">Material: Felt, Wool</p>
                     <p class="m-0 mb-2">Description: A pump pink pig with plush fur, a button-like snout, and big curious eyes.</p>
                   </div>
+
+                  <!-- Color & Size Choices -->
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    
+                    <!-- Color options -->
+                    <div class="card-actions" data-group="color">
+                      <span class="d-block fs-7 mb-2">Color</span>
+                      <div class="d-flex align-items-center gap-3">
+                        <button type="button" class="color-swatch swatch-gray rounded-circle border-0 p-0 active" data-value="gray" aria-label="Gray"></button>
+                        <button type="button" class="color-swatch swatch-brown rounded-circle border-0 p-0" data-value="brown" aria-label="Brown"></button>
+                        <button type="button" class="color-swatch swatch-cream rounded-circle border p-0" data-value="cream" aria-label="Cream"></button>
+                      </div>
+                    </div>
+
+                    <!-- Size options -->
+                    <div class="card-actions" data-group="size">
+                      <span class="d-block fs-7 mb-2">Size</span>
+                      <div class="d-flex align-items-center gap-2" role="group" aria-label="Size selection">
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm active" data-value="small">S</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="medium">M</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="large">L</button>
+                      </div>
+                    </div>
+
+                  </div>
+
                   <div class="card-actions mt-auto">
-                    <label class="qty py-0 px-1 small w-25">
-                      <span class="px-1">Quantity</span>
-                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                    <label class="qty d-flex flex-column rounded-1 py-0 px-1 small w-25">
+                      <span class="d-inline-flex align-self-start px-1">Quantity</span>
+                      <select class="form-select form-select-sm m-0 py-0 ps-2 pe-4 w-100 border-0 bg-transparent shadow-none">
                         <option>1</option>
                         <option>2</option>
                         <option>3</option>
                       </select>
                     </label>
-                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                    <button class="add border-0 rounded fw-medium small py-2 px-3" data-add>Add to Cart</button>
                   </div>
                 </div>
               </article>
@@ -312,29 +516,58 @@
 
             <!-- item 8 -->
             <div class="col-12 col-md-6 col-lg-4">
-              <article class="card h-100">
+              <article class="card overflow-hidden rounded-3 h-100">
                 <a class="card-media ratio ratio-4x3" href="#">
                   <img src="/img/needle-felt/retriever2.png" alt="Retriever" class="w-100 h-100">
                 </a>
                 <div class="card-body p-3">
                   <div class="card-title">
-                    <div><h5 class="fs-6 mb-0">Retriever</h5><span class="small">Needle-felt</span></div>
-                    <div><small>starting</small><br>$38.50</div>
+                    <div><h5 class="fs-6 mb-0">Retriever</h5><span class="small">Needle Felt</span></div>
+                    <div>
+                      <small>starting</small>
+                      <p class="price-value mb-0">$38.50</p>
+                    </div>
                   </div>
                   <div class="card-copy fs-6 mb-2">
                     <p class="m-0 mb-2">Material: Felt, Wool</p>
                     <p class="m-0 mb-2">Description: A honey-brown companion with attentive ears and a gentle smile.</p>
                   </div>
+
+                  <!-- Color & Size Choices -->
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    
+                    <!-- Color options -->
+                    <div class="card-actions" data-group="color">
+                      <span class="d-block fs-7 mb-2">Color</span>
+                      <div class="d-flex align-items-center gap-3">
+                        <button type="button" class="color-swatch swatch-gray rounded-circle border-0 p-0 active" data-value="gray" aria-label="Gray"></button>
+                        <button type="button" class="color-swatch swatch-brown rounded-circle border-0 p-0" data-value="brown" aria-label="Brown"></button>
+                        <button type="button" class="color-swatch swatch-cream rounded-circle border p-0" data-value="cream" aria-label="Cream"></button>
+                      </div>
+                    </div>
+
+                    <!-- Size options -->
+                    <div class="card-actions" data-group="size">
+                      <span class="d-block fs-7 mb-2">Size</span>
+                      <div class="d-flex align-items-center gap-2" role="group" aria-label="Size selection">
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm active" data-value="small">S</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="medium">M</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="large">L</button>
+                      </div>
+                    </div>
+
+                  </div>
+
                   <div class="card-actions mt-auto">
-                    <label class="qty py-0 px-1 small w-25">
-                      <span class="px-1">Quantity</span>
-                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                    <label class="qty d-flex flex-column rounded-1 py-0 px-1 small w-25">
+                      <span class="d-inline-flex align-self-start px-1">Quantity</span>
+                      <select class="form-select form-select-sm m-0 py-0 ps-2 pe-4 w-100 border-0 bg-transparent shadow-none">
                         <option>1</option>
                         <option>2</option>
                         <option>3</option>
                       </select>
                     </label>
-                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                    <button class="add border-0 rounded fw-medium small py-2 px-3" data-add>Add to Cart</button>
                   </div>
                 </div>
               </article>
@@ -342,29 +575,58 @@
 
             <!-- item 9 -->
             <div class="col-12 col-md-6 col-lg-4">
-              <article class="card h-100">
+              <article class="card overflow-hidden rounded-3 h-100">
                 <a class="card-media ratio ratio-4x3" href="#">
                   <img src="/img/needle-felt/sheep2.png" alt="Sheep" class="w-100 h-100">
                 </a>
                 <div class="card-body p-3">
                   <div class="card-title">
-                    <div><h5 class="fs-6 mb-0">Sheep</h5><span class="small">Needle-felt</span></div>
-                    <div><small>starting</small><br>$34.50</div>
+                    <div><h5 class="fs-6 mb-0">Sheep</h5><span class="small">Needle Felt</span></div>
+                    <div>
+                      <small>starting</small>
+                      <p class="price-value mb-0">$34.50</p>
+                    </div>
                   </div>
                   <div class="card-copy fs-6 mb-2">
                     <p class="m-0 mb-2">Material: Felt, Wool</p>
                     <p class="m-0 mb-2">Description: A cloud of curly wool with a sweet face and tiny dark feet.</p>
                   </div>
+
+                  <!-- Color & Size Choices -->
+                  <div class="d-flex flex-wrap justify-content-between align-items-center gap-3 mb-4">
+                    
+                    <!-- Color options -->
+                    <div class="card-actions" data-group="color">
+                      <span class="d-block fs-7 mb-2">Color</span>
+                      <div class="d-flex align-items-center gap-3">
+                        <button type="button" class="color-swatch swatch-gray rounded-circle border-0 p-0 active" data-value="gray" aria-label="Gray"></button>
+                        <button type="button" class="color-swatch swatch-brown rounded-circle border-0 p-0" data-value="brown" aria-label="Brown"></button>
+                        <button type="button" class="color-swatch swatch-cream rounded-circle border p-0" data-value="cream" aria-label="Cream"></button>
+                      </div>
+                    </div>
+
+                    <!-- Size options -->
+                    <div class="card-actions" data-group="size">
+                      <span class="d-block fs-7 mb-2">Size</span>
+                      <div class="d-flex align-items-center gap-2" role="group" aria-label="Size selection">
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm active" data-value="small">S</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="medium">M</button>
+                        <button type="button" class="size-btn btn btn-outline-dark btn-sm" data-value="large">L</button>
+                      </div>
+                    </div>
+
+                  </div>
+
                   <div class="card-actions mt-auto">
-                    <label class="qty py-0 px-1 small w-25">
-                      <span class="px-1">Quantity</span>
-                      <select class="form-select form-select-sm py-0 ps-2 pe-4 w-100">
+                    <label class="qty d-flex flex-column rounded-1 py-0 px-1 small w-25">
+                      <span class="d-inline-flex align-self-start px-1">Quantity</span>
+                      <select class="form-select form-select-sm m-0 py-0 ps-2 pe-4 w-100 border-0 bg-transparent shadow-none">
                         <option>1</option>
                         <option>2</option>
                         <option>3</option>
                       </select>
                     </label>
-                    <button class="add small py-2 px-3" data-add>Add to Cart</button>
+                    <button class="add border-0 rounded fw-medium small py-2 px-3" data-add>Add to Cart</button>
                   </div>
                 </div>
               </article>

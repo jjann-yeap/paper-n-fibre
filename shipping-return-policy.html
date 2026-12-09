@@ -46,63 +46,194 @@
         </nav>
 
         <!-- hero -->
-        <section class="policy-hero py-4 px-4 p-md-5"><small>HERE TO HELP</small>
+        <section class="policy-hero py-4 px-4 p-md-5">
+          <small>HERE TO HELP</small>
           <h1 class="fs-2 my-3">Shipping &amp; Returns</h1>
-          <p>Made with care. Sent with care.<br>A little guidance for your handmade delivery, from our studio to
-            you.</p>
+          <p>Made with care. Sent with care.<br>
+            A little guidance for your handmade delivery, from our studio to you.
+          </p>
         </section>
 
         <!-- aside + content -->
         <div class="policy-grid row g-4 mt-4">
 
           <!-- side bar -->
-          <aside class="policy-aside col-12 col-lg-3 pt-5">
-            <h2 class="fs-5 mb-2">A little peace of mind</h2>
-            <p>Every piece is handmade, so a little planning helps your gift arrive at the right moment.</p>
-            <div class="gift-box my-4 p-4"><b>Gifting for a special date?</b>
-              <p>Check the making time on the product page and allow for delivery too. For a time-sensitive
+          <aside class="policy-aside col-12 col-lg-3">
+            <h2 class="fs-5 mb-1">Estimated arrival</h2>
+            <small class="d-block text-muted mb-3">Crafting time + delivery time</small>
+            <p class="small">Select a collection below to see your estimated crafting and shipping timeline</p>
+            
+            <!-- Interactive Accorcdion -->
+            <div class="accordion accordion-flush w-100" id="collectionAccordion">
+  
+              <!-- Amigurumi -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-amigurumi">
+                  <button class="accordion-button rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-amigurumi" aria-expanded="true" aria-controls="collapse-amigurumi" data-key="amigurumi">
+                    Amigurumi
+                  </button>
+                </h2>
+                <div id="collapse-amigurumi" class="accordion-collapse collapse show" aria-labelledby="heading-amigurumi" data-bs-parent="#collectionAccordion">
+                  <div class="accordion-body">
+                    Amigurumi collection details or sub-links go here.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Origami -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-origami">
+                  <button class="accordion-button collapsed rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-origami" aria-expanded="false" aria-controls="collapse-origami" data-key="origami">
+                    Origami
+                  </button>
+                </h2>
+                <div id="collapse-origami" class="accordion-collapse collapse" aria-labelledby="heading-origami" data-bs-parent="#collectionAccordion">
+                  <div class="accordion-body">
+                    Origami collection details or sub-links go here.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Needle Felt -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-needle-felt">
+                  <button class="accordion-button collapsed rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-needle-felt" aria-expanded="false" aria-controls="collapse-needle-felt" data-key="needle-felt">
+                    Needle Felt
+                  </button>
+                </h2>
+                <div id="collapse-needle-felt" class="accordion-collapse collapse" aria-labelledby="heading-needle-felt" data-bs-parent="#collectionAccordion">
+                  <div class="accordion-body">
+                    Needle Felt collection details or sub-links go here.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Crepe Flower -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-crepe">
+                  <button class="accordion-button collapsed rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-crepe" aria-expanded="false" aria-controls="collapse-crepe" data-key="crepe">
+                    Crepe Flower
+                  </button>
+                </h2>
+                <div id="collapse-crepe" class="accordion-collapse collapse" aria-labelledby="heading-crepe" data-bs-parent="#collectionAccordion">
+                  <div class="accordion-body">
+                    Crepe Flower collection details or sub-links go here.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Pepakura -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-pepakura">
+                  <button class="accordion-button collapsed rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-pepakura" aria-expanded="false" aria-controls="collapse-pepakura" data-key="pepakura">
+                    Pepakura
+                  </button>
+                </h2>
+                <div id="collapse-pepakura" class="accordion-collapse collapse" aria-labelledby="heading-pepakura" data-bs-parent="#collectionAccordion">
+                  <div class="accordion-body">
+                    Pepakura collection details or sub-links go here.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Papier-Mâché -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-papier">
+                  <button class="accordion-button collapsed rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-papier" aria-expanded="false" aria-controls="collapse-papier" data-key="papier">
+                    Papier-Mâché
+                  </button>
+                </h2>
+                <div id="collapse-papier" class="accordion-collapse collapse" aria-labelledby="heading-papier" data-bs-parent="#collectionAccordion">
+                  <div class="accordion-body">
+                    Papier-Mâché collection details or sub-links go here.
+                  </div>
+                </div>
+              </div>
+
+              <!-- Custom Orders -->
+              <div class="accordion-item">
+                <h2 class="accordion-header" id="heading-custom">
+                  <button class="accordion-button collapsed rounded-0" type="button" data-bs-toggle="collapse" data-bs-target="#collapse-custom" aria-expanded="false" aria-controls="collapse-custom" data-key="custom">
+                    Custom Orders
+                  </button>
+                </h2>
+                <div id="collapse-custom" class="accordion-collapse collapse" aria-labelledby="heading-custom" data-bs-parent="#collectionAccordion">
+                  <div class="accordion-body">
+                    Custom Orders details or inquiry form link go here.
+                  </div>
+                </div>
+              </div>
+
+            </div>
+
+            <div class="mt-auto">
+              <h2 class="fs-5 mb-2">A little peace of mind</h2>
+              <p>Every piece is handmade, so a little planning helps your gift arrive at the right moment.</p>
+              <div class="gift-box my-4 p-4">
+                <b>Gifting for a special date?</b>
+                <p>Check the making time on the product page and allow for delivery too. For a time-sensitive
                 gift, get in touch before ordering.</p>
-            </div><b>Making time + delivery time<br>= your estimated arrival</b>
+              </div>
+              🌿 Every piece is crafted to order using sustainable materials. 
+              Holiday carrier volume may add 1–3 transit days.
+            </div>
+
           </aside>
+
+          <!-- shipping & returns policy -->
           <div class="policy-content col-12 col-lg-9">
+
+            <!-- shipping -->
             <section class="mb-5 p-3">
               <h2 class="mt-0">Shipping</h2>
               <p>From our hands to your doorstep</p>
+              
               <h3 class="fs-6">Preparing your order</h3>
               <p>Our pieces are made by hand, one at a time. Please check each product page for its making or
                 processing time. This is separate from the time your parcel spends in transit.</p>
+              
               <h3 class="fs-6">Delivery options &amp; costs</h3>
               <p>Available destinations, delivery options and shipping charges are shown at checkout. Your
                 delivery estimate depends on the destination and service selected.</p>
+              
               <h3 class="fs-6">Following your parcel</h3>
               <p>Once your order is on its way, look out for a dispatch confirmation. If tracking is available
                 for your chosen service, you’ll find the details there.</p>
+              
               <h3 class="fs-6">Delays, addresses &amp; international orders</h3>
               <p>Please double-check your delivery address before placing an order. International orders may
                 also incur local duties or taxes.</p>
+
             </section>
+
+            <!-- returns -->
             <section class="mb-5 p-3">
               <h2 class="mt-0">Returns &amp; refunds</h2>
               <p>Let’s find the right next step</p>
+              
               <h3 class="fs-6">Before you send anything back</h3>
               <p>Contact us with your order number and the reason for your request. We’ll confirm the return
                 eligibility and next step.</p>
+              
               <h3 class="fs-6">Custom &amp; personalised pieces</h3>
               <p>Made-to-order and personalised pieces are created especially for you. Return options may
                 differ from ready-made items.</p>
-              <div class="steps row g-3 mt-0">
+            
+                <div class="steps row g-3 mt-0">
                 <div class="col-12 col-md-4">
                   <div class="step-card p-3"><b>1</b>
                     <h3 class="fs-6">Get in touch</h3>
                     <p>Share your order number.</p>
                   </div>
                 </div>
+             
                 <div class="col-12 col-md-4">
                   <div class="step-card p-3"><b>2</b>
                     <h3 class="fs-6">Wait for guidance</h3>
                     <p>We’ll explain the options.</p>
                   </div>
                 </div>
+         
                 <div class="col-12 col-md-4">
                   <div class="step-card p-3"><b>3</b>
                     <h3 class="fs-6">Pack with care</h3>
@@ -110,21 +241,26 @@
                   </div>
                 </div>
               </div>
-              <h3 class="fs-6">Refunds</h3>
+    
+              <h3 class="fs-6 mt-4">Refunds</h3>
               <p>If a refund is approved, we’ll confirm the amount before processing it to the original
                 payment method.</p>
+
             </section>
+
+            <!-- contact -->
+            <div class="order-help d-flex flex-column align-items-start justify-content-between gap-3 rounded-4 mt-4 mb-5 p-4">
+              <div>
+                <h2>Need a hand with your order?</h2>
+                <p>Reply to your order confirmation with your order number and question.</p>
+              </div>
+              <a class="button py-2 px-4" href="mailto:hello@paperandfibre.example">Contact Us</a>
+            </div>
+
           </div>
+        
         </div>
-        <div class="order-help mt-4 mb-5 p-4">
-          <div>
-            <h2>Need a hand with your order?</h2>
-            <p>Reply to your order confirmation with your order number and question.</p>
-          </div>
-          <a class="button py-2 px-4" href="mailto:hello@paperandfibre.example">
-            Contact Us
-          </a>
-        </div>
+
       </div>
     </main>
 

@@ -24,8 +24,12 @@ A responsive, multi-page storefront showcasing handmade craft products.
 ├── index.html
 ├── category_amigurumi.html
 ├── category_crepe-flower.html
+├── category_needle-felt.html
 ├── category_origami.html
+├── category_papier-mache.html
+├── category_pepakura.html
 ├── checkout.html
+├── contact.html
 ├── shipping-return-policy.html
 ├── items/
 │   └── amigurumi-koala.html
@@ -33,6 +37,8 @@ A responsive, multi-page storefront showcasing handmade craft products.
 │   └── styles.css
 ├── script/
 │   └── header-footer.js
+│   └── product-detail.js
+│   └── order.js
 ├── img/
 └── favicon/
 ```

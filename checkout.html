@@ -24,6 +24,7 @@
   <!-- javascript -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
   <script src="script/header-footer.js" defer></script>
+  <script src="script/order.js" defer></script>
 </head>
 
 <body>
@@ -92,8 +93,58 @@
               </label>
               <label class="field small col-12 col-sm-6">
                 <span>State <em class="fs-6">*</em></span>
-                <select class="py-2 px-3 form-select" required>
-                  <option>State</option>
+                <select class="py-2 px-3 form-select rounded-3" name="state" aria-label="US State" required>
+                  <option value="">Select a state</option>
+                  <option value="AL">Alabama</option>
+                  <option value="AK">Alaska</option>
+                  <option value="AZ">Arizona</option>
+                  <option value="AR">Arkansas</option>
+                  <option value="CA">California</option>
+                  <option value="CO">Colorado</option>
+                  <option value="CT">Connecticut</option>
+                  <option value="DE">Delaware</option>
+                  <option value="FL">Florida</option>
+                  <option value="GA">Georgia</option>
+                  <option value="HI">Hawaii</option>
+                  <option value="ID">Idaho</option>
+                  <option value="IL">Illinois</option>
+                  <option value="IN">Indiana</option>
+                  <option value="IA">Iowa</option>
+                  <option value="KS">Kansas</option>
+                  <option value="KY">Kentucky</option>
+                  <option value="LA">Louisiana</option>
+                  <option value="ME">Maine</option>
+                  <option value="MD">Maryland</option>
+                  <option value="MA">Massachusetts</option>
+                  <option value="MI">Michigan</option>
+                  <option value="MN">Minnesota</option>
+                  <option value="MS">Mississippi</option>
+                  <option value="MO">Missouri</option>
+                  <option value="MT">Montana</option>
+                  <option value="NE">Nebraska</option>
+                  <option value="NV">Nevada</option>
+                  <option value="NH">New Hampshire</option>
+                  <option value="NJ">New Jersey</option>
+                  <option value="NM">New Mexico</option>
+                  <option value="NY">New York</option>
+                  <option value="NC">North Carolina</option>
+                  <option value="ND">North Dakota</option>
+                  <option value="OH">Ohio</option>
+                  <option value="OK">Oklahoma</option>
+                  <option value="OR">Oregon</option>
+                  <option value="PA">Pennsylvania</option>
+                  <option value="RI">Rhode Island</option>
+                  <option value="SC">South Carolina</option>
+                  <option value="SD">South Dakota</option>
+                  <option value="TN">Tennessee</option>
+                  <option value="TX">Texas</option>
+                  <option value="UT">Utah</option>
+                  <option value="VT">Vermont</option>
+                  <option value="VA">Virginia</option>
+                  <option value="WA">Washington</option>
+                  <option value="WV">West Virginia</option>
+                  <option value="WI">Wisconsin</option>
+                  <option value="WY">Wyoming</option>
                 </select>
               </label>
               <label class="field small col-12 col-sm-6">
@@ -102,8 +153,8 @@
               </label>
               <label class="field small col-12 col-sm-6">
                 <span>Country <em class="fs-6">*</em></span>
-                <select class="py-2 px-3 form-select" required>
-                  <option>Country</option>
+                <select class="py-2 px-3 form-select rounded-3">
+                  <option selected aria-selected="true">United States</option>
                 </select>
               </label>
             </div>
@@ -142,8 +193,58 @@
                 </label>
                 <label class="field small col-12 col-sm-6">
                   <span>State <em class="fs-6">*</em></span>
-                  <select class="py-2 px-3 form-select">
-                    <option>State</option>
+                  <select class="py-2 px-3 form-select rounded-3" name="state" aria-label="US State" required>
+                    <option value="">Select a state</option>
+                    <option value="AL">Alabama</option>
+                    <option value="AK">Alaska</option>
+                    <option value="AZ">Arizona</option>
+                    <option value="AR">Arkansas</option>
+                    <option value="CA">California</option>
+                    <option value="CO">Colorado</option>
+                    <option value="CT">Connecticut</option>
+                    <option value="DE">Delaware</option>
+                    <option value="FL">Florida</option>
+                    <option value="GA">Georgia</option>
+                    <option value="HI">Hawaii</option>
+                    <option value="ID">Idaho</option>
+                    <option value="IL">Illinois</option>
+                    <option value="IN">Indiana</option>
+                    <option value="IA">Iowa</option>
+                    <option value="KS">Kansas</option>
+                    <option value="KY">Kentucky</option>
+                    <option value="LA">Louisiana</option>
+                    <option value="ME">Maine</option>
+                    <option value="MD">Maryland</option>
+                    <option value="MA">Massachusetts</option>
+                    <option value="MI">Michigan</option>
+                    <option value="MN">Minnesota</option>
+                    <option value="MS">Mississippi</option>
+                    <option value="MO">Missouri</option>
+                    <option value="MT">Montana</option>
+                    <option value="NE">Nebraska</option>
+                    <option value="NV">Nevada</option>
+                    <option value="NH">New Hampshire</option>
+                    <option value="NJ">New Jersey</option>
+                    <option value="NM">New Mexico</option>
+                    <option value="NY">New York</option>
+                    <option value="NC">North Carolina</option>
+                    <option value="ND">North Dakota</option>
+                    <option value="OH">Ohio</option>
+                    <option value="OK">Oklahoma</option>
+                    <option value="OR">Oregon</option>
+                    <option value="PA">Pennsylvania</option>
+                    <option value="RI">Rhode Island</option>
+                    <option value="SC">South Carolina</option>
+                    <option value="SD">South Dakota</option>
+                    <option value="TN">Tennessee</option>
+                    <option value="TX">Texas</option>
+                    <option value="UT">Utah</option>
+                    <option value="VT">Vermont</option>
+                    <option value="VA">Virginia</option>
+                    <option value="WA">Washington</option>
+                    <option value="WV">West Virginia</option>
+                    <option value="WI">Wisconsin</option>
+                    <option value="WY">Wyoming</option>
                   </select>
                 </label>
                 <label class="field small col-12 col-sm-6">
@@ -152,8 +253,8 @@
                 </label>
                 <label class="field small col-12 col-sm-6">
                   <span>Country <em class="fs-6">*</em></span>
-                  <select class="py-2 px-3 form-select">
-                    <option>Country</option>
+                  <select class="py-2 px-3 form-select rounded-3">
+                    <option selected aria-selected="true">United States</option>
                   </select>
                 </label>
               </div>
@@ -161,40 +262,46 @@
           </div>
           
 
-          <!-- shipping -->
+          <!-- shipping method -->
           <div class="my-md-3">
             <h2 class="fs-5 mt-4 mb-2 mx-0">Shipping options</h2>
             <label class="shipping-choice small p-2">
-              <span><input type="radio" name="ship" checked class="me-2 form-check-input border-primary"> Standard · 7 days</span>
+              <span><input type="radio" name="ship" value="6.99" checked class="me-2 form-check-input border-primary"> Standard · 7 days</span>
               <span>$6.99</span>
             </label>
             <label class="shipping-choice small p-2">
-              <span><input type="radio" name="ship" class="me-2 form-check-input border-primary"> Express · 2 days</span>
+              <span><input type="radio" name="ship" value="13.99" class="me-2 form-check-input border-primary"> Express · 2 days</span>
               <span>$13.99</span>
             </label>
           </div>
           
-          <!-- payment -->
+          <!-- payment method -->
           <div class="payment-title my-md-3">
             <!-- title + card type -->
             <h2 class="fs-5 mt-3 mb-2 mx-0">Payment</h2>
-            <div class="payment-icons m-0" aria-label="Payment type">
+            <div class="payment-icons d-flex flex-wrap gap-4 m-0" aria-label="Payment type">
               <label>
                 <input type="radio" name="payment" checked class="form-check-input border-primary">
-                <span class="visa py-1"><img src="/img/payment/visa.svg" alt="Visa" class="mw-100 mh-100"></span>
-                <span class="mastercard py-1 w-auto"><img src="/img/payment/mastercard.svg" alt="Mastercard" class="mw-100 mh-100"></span>
-                <span class="amex py-1"><img src="/img/payment/amex.svg" alt="American Express" class="mw-100 mh-100"></span>
+                <span class="visa d-inline-flex align-items-center justify-content-center rounded-1 py-1">
+                  <img src="/img/payment/visa.svg" alt="Visa" class="mw-100 mh-100">
+                </span>
+                <span class="mastercard d-inline-flex align-items-center justify-content-center rounded-1 py-1 w-auto">
+                  <img src="/img/payment/mastercard.svg" alt="Mastercard" class="mw-100 mh-100">
+                </span>
+                <span class="amex d-inline-flex align-items-center justify-content-center rounded-1 py-1">
+                  <img src="/img/payment/amex.svg" alt="American Express" class="mw-100 mh-100">
+                </span>
               </label>
               <label>
                 <input type="radio" name="payment" class="form-check-input border-primary">
-                <span class="paypal-mark small py-1">
+                <span class="paypal-mark d-inline-flex align-items-center justify-content-center rounded-1 small py-1">
                   <img src="/img/payment/paypal.svg" alt="Paypal" class="mw-100 mh-100 w-auto"><b>ayPal</b>
                 </span>
               </label>
             </div>
           </div>
 
-          <!--  card info -->
+          <!--  credit/debit card info -->
           <div class="card-fields row g-2 mt-0">
             <label class="field small card-number col-12 col-md-8">
               <span>Card number <em class="fs-6">*</em></span>
@@ -217,20 +324,29 @@
           <p class="confirmation small mt-2">Made to order · you will receive an email confirmation when we ship</p>
         </div>
 
-        <aside class="summary small col-12 col-md-5 order-1 order-md-2 p-4 mt-0 mt-md-5 h-auto">
+        <!-- cart summary -->
+        <aside class="summary align-self-start border rounded-3 small col-12 col-md-5 order-1 order-md-2 p-4 mt-0 mt-md-5 h-auto">
           <h2 class="fs-4 m-0 mb-3">Order summary</h2>
           <div data-cart-items></div>
+
           <div class="promo row g-2 mt-3 mb-3">
-            <input class="col p-2 form-control" placeholder="Promo code">
-            <button class="col-auto" type="button">Apply</button></div>
+            <input class="col p-2 border-right-0 rounded-start form-control" placeholder="Promo code">
+            <button class="col-auto rounded-end" type="button">Apply</button></div>
           <div class="summary-row py-2">
             <span>Subtotal</span>
             <b data-cart-subtotal>$0.00</b>
           </div>
           <div class="summary-row py-2">
-            <span>Shipping</span><span>Enter shipping address</span></div>
-          <div class="summary-row py-2"><span>Tax</span><span>Based on postal code</span></div>
-          <div class="summary-row py-2"><b>Total</b><b>$45.00</b></div>
+            <span>Shipping</span>
+            <span data-shipping-cost>$6.99</span>
+          </div>
+          <div class="summary-row py-2">
+            <span>Tax</span>
+            <span>Based on postal code</span>
+          </div>
+          <div class="summary-row py-2">
+            <b>Estimated total</b><b data-order-total>$0.00</b>
+          </div>
         </aside>
       </form>
     </div>

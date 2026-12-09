@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Paper & Fibre — Order & Delivery Timeline</title>
+  <style>
+    :root {
+      --bg-linen: #faf7f2;
+      --bg-card: #ffffff;
+      --text-charcoal: #2c2825;
+      --text-muted: #6e655f;
+      --border-sand: #e6dfd5;
+
+      /* Earthy Artisan Accents */
+      --terracotta: #c86d51;
+      --terracotta-bg: #fcf3f0;
+      --terracotta-border: #f0d0c5;
+
+      --slate-blue: #5b7c8d;
+      --slate-bg: #f1f6f8;
+      --slate-border: #c9dce3;
+
+      --sage-green: #5c7a64;
+      --sage-bg: #f1f6f2;
+      --sage-border: #c8dcd0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg-linen);
+      color: var(--text-charcoal);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      padding: 1.5rem;
+    }
+
+    .pf-timeline-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-sand);
+      border-radius: 16px;
+      padding: 2.25rem 2rem;
+      max-width: 760px;
+      width: 100%;
+      box-shadow: 0 12px 32px -8px rgba(44, 40, 37, 0.06);
+    }
+
+    .pf-header {
+      text-align: center;
+      margin-bottom: 1.5rem;
+    }
+
+    .pf-eyebrow {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 700;
+      color: var(--terracotta);
+      margin-bottom: 0.35rem;
+      display: block;
+    }
+
+    .pf-header h2 {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.55rem;
+      font-weight: 600;
+      color: var(--text-charcoal);
+      margin-bottom: 0.35rem;
+    }
+
+    .pf-header p {
+      color: var(--text-muted);
+      font-size: 0.92rem;
+    }
+
+    /* Collection Selector Tabs */
+    .collection-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.5rem;
+      margin-bottom: 2rem;
+    }
+
+    .tab-btn {
+      background: var(--bg-linen);
+      border: 1px solid var(--border-sand);
+      color: var(--text-muted);
+      padding: 0.45rem 0.95rem;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .tab-btn:hover {
+      border-color: var(--terracotta);
+      color: var(--text-charcoal);
+    }
+
+    .tab-btn.active {
+      background: var(--text-charcoal);
+      border-color: var(--text-charcoal);
+      color: #ffffff;
+    }
+
+    /* Equation Row */
+    .equation-row {
+      display: flex;
+      align-items: stretch;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 2rem;
+    }
+
+    .step-box {
+      flex: 1;
+      border-radius: 12px;
+      padding: 1.35rem 1rem;
+      text-align: center;
+      border: 1px solid transparent;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      transition: transform 0.2s ease;
+    }
+
+    .step-making {
+      background-color: var(--terracotta-bg);
+      border-color: var(--terracotta-border);
+    }
+
+    .step-shipping {
+      background-color: var(--slate-bg);
+      border-color: var(--slate-border);
+    }
+
+    .step-arrival {
+      background-color: var(--sage-bg);
+      border-color: var(--sage-border);
+    }
+
+    .step-icon {
+      font-size: 1.75rem;
+      margin-bottom: 0.5rem;
+      display: block;
+    }
+
+    .step-label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-bottom: 0.3rem;
+    }
+
+    .step-value {
+      font-family: Georgia, "Times New Roman", serif;
+      font-size: 1.3rem;
+      font-weight: 700;
+      color: var(--text-charcoal);
+      margin-bottom: 0.3rem;
+    }
+
+    .step-subtext {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    .operator {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      user-select: none;
+    }
+
+    /* Proportional Timeline Bar */
+    .timeline-section {
+      padding-top: 0.5rem;
+    }
+
+    .timeline-bar {
+      display: flex;
+      height: 11px;
+      border-radius: 999px;
+      overflow: hidden;
+      background-color: var(--border-sand);
+      margin-bottom: 0.75rem;
+    }
+
+    .bar-making {
+      background-color: var(--terracotta);
+      transition: flex 0.35s ease;
+    }
+
+    .bar-shipping {
+      background-color: var(--slate-blue);
+      transition: flex 0.35s ease;
+    }
+
+    .timeline-legend {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    .dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-right: 5px;
+    }
+
+    .pf-footer-note {
+      margin-top: 1.5rem;
+      padding-top: 1rem;
+      border-top: 1px dashed var(--border-sand);
+      text-align: center;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    @media (max-width: 640px) {
+      .equation-row {
+        flex-direction: column;
+      }
+      .operator {
+        margin: -0.25rem 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="pf-timeline-card">
+    <div class="pf-header">
+      <span class="pf-eyebrow">Made By Hand, One Piece At A Time</span>
+      <h2>From Our Work Table to Your Door</h2>
+      <p>Select a collection below to see your estimated crafting and shipping timeline</p>
+    </div>
+
+    <!-- Interactive Collection Filter -->
+    <div class="collection-tabs" role="tablist">
+      <button class="tab-btn active" data-key="amigurumi">Amigurumi &amp; Felt</button>
+      <button class="tab-btn" data-key="paper">Pepakura &amp; Origami</button>
+      <button class="tab-btn" data-key="crepe">Crepe Flowers</button>
+      <button class="tab-btn" data-key="papier">Papier-Mâché</button>
+      <button class="tab-btn" data-key="custom">Custom Orders</button>
+    </div>
+
+    <!-- Visual Equation -->
+    <div class="equation-row">
+      <div class="step-box step-making">
+        <span class="step-icon" id="making-icon" aria-hidden="true">🧶</span>
+        <div class="step-label">Making Time</div>
+        <div class="step-value" id="making-time">2 – 4 Days</div>
+        <div class="step-subtext" id="making-desc">Crocheting organic yarn or needle-felting wool</div>
+      </div>
+
+      <div class="operator" aria-hidden="true">+</div>
+
+      <div class="step-box step-shipping">
+        <span class="step-icon" aria-hidden="true">📦</span>
+        <div class="step-label">Shipping Time</div>
+        <div class="step-value" id="shipping-time">2 – 5 Days</div>
+        <div class="step-subtext">Eco-friendly wrapping &amp; standard transit</div>
+      </div>
+
+      <div class="operator" aria-hidden="true">=</div>
+
+      <div class="step-box step-arrival">
+        <span class="step-icon" aria-hidden="true">🏡</span>
+        <div class="step-label">Estimated Arrival</div>
+        <div class="step-value" id="total-time">4 – 9 Days</div>
+        <div class="step-subtext">Delivered with care to your doorstep</div>
+      </div>
+    </div>
+
+    <!-- Proportional Progress Bar -->
+    <div class="timeline-section">
+      <div class="timeline-bar">
+        <div class="bar-making" id="bar-making" style="flex: 3;"></div>
+        <div class="bar-shipping" id="bar-shipping" style="flex: 4;"></div>
+      </div>
+      <div class="timeline-legend">
+        <span><i class="dot" style="background: var(--terracotta);"></i><span id="legend-craft">Handcrafting (~43%)</span></span>
+        <span><i class="dot" style="background: var(--slate-blue);"></i><span id="legend-ship">Careful Transit (~57%)</span></span>
+        <span id="legend-avg">Avg. Total: ~7 Business Days</span>
+      </div>
+    </div>
+
+    <div class="pf-footer-note">
+      🌿 Every piece is crafted to order using sustainable materials. Holiday carrier volume may add 1–3 transit days.
+    </div>
+  </div>
+
+  <script>
+    const timelines = {
+      amigurumi: {
+        icon: "🧶",
+        making: "2 – 4 Days",
+        desc: "Crocheting organic yarn or needle-felting wool",
+        shipping: "2 – 5 Days",
+        total: "4 – 9 Days",
+        craftWeight: 3,
+        shipWeight: 4,
+        avg: "Avg. Total: ~7 Business Days"
+      },
+      paper: {
+        icon: "🦢",
+        making: "1 – 2 Days",
+        desc: "Pre-cutting Pepakura kits or hand-folding origami",
+        shipping: "2 – 5 Days",
+        total: "3 – 7 Days",
+        craftWeight: 1.5,
+        shipWeight: 3.5,
+        avg: "Avg. Total: ~5 Business Days"
+      },
+      crepe: {
+        icon: "🌸",
+        making: "2 – 3 Days",
+        desc: "Hand-shaping crepe petals & assembling stems",
+        shipping: "2 – 5 Days",
+        total: "4 – 8 Days",
+        craftWeight: 2.5,
+        shipWeight: 3.5,
+        avg: "Avg. Total: ~6 Business Days"
+      },
+      papier: {
+        icon: "🦊",
+        making: "4 – 7 Days",
+        desc: "Sculpting recycled paper, layer drying & book-page finish",
+        shipping: "2 – 5 Days",
+        total: "6 – 12 Days",
+        craftWeight: 5.5,
+        shipWeight: 3.5,
+        avg: "Avg. Total: ~9 Business Days"
+      },
+      custom: {
+        icon: "✨",
+        making: "5 – 10 Days",
+        desc: "Design sketch approval & bespoke handcrafting",
+        shipping: "2 – 5 Days",
+        total: "7 – 15 Days",
+        craftWeight: 7.5,
+        shipWeight: 3.5,
+        avg: "Avg. Total: ~11 Business Days"
+      }
+    };
+
+    const buttons = document.querySelectorAll(".tab-btn");
+    buttons.forEach(btn => {
+      btn.addEventListener("click", () => {
+        buttons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const data = timelines[btn.dataset.key];
+        const craftPct = Math.round((data.craftWeight / (data.craftWeight + data.shipWeight)) * 100);
+        const shipPct = 100 - craftPct;
+
+        document.getElementById("making-icon").textContent = data.icon;
+        document.getElementById("making-time").textContent = data.making;
+        document.getElementById("making-desc").textContent = data.desc;
+        document.getElementById("shipping-time").textContent = data.shipping;
+        document.getElementById("total-time").textContent = data.total;
+
+        document.getElementById("bar-making").style.flex = data.craftWeight;
+        document.getElementById("bar-shipping").style.flex = data.shipWeight;
+
+        document.getElementById("legend-craft").textContent = `Handcrafting (~${craftPct}%)`;
+        document.getElementById("legend-ship").textContent = `Careful Transit (~${shipPct}%)`;
+        document.getElementById("legend-avg").textContent = data.avg;
+      });
+    });
+  </script>
+
+</body>
+</html>
