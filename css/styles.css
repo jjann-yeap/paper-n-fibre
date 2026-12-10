@@ -616,31 +616,35 @@ main {
   border-bottom: 1px solid var(--gray-400);
 }
 
-/* ------------------ */
-/* Shipping & returns */
-/* ------------------ */
-.policy-hero {
-  border-radius: var(--bs-border-radius-xxl);
+/* --------------------- */
+/* subpages hero & title */
+/* --------------------- */
+.subpage-hero {
   background: var(--gray-200);
-  text-align: center;
 }
 
-.policy-hero small {
+.subpage-hero small {
   letter-spacing: 4px;
 }
 
-.policy-hero h1 {
+.subpage-hero h1 {
   color: var(--green-700);
-  font-weight: 680;
 }
 
+.subpage-hero p {
+  max-width: 50rem;
+}
+
+/* ------------------ */
+/* Shipping & returns */
+/* ------------------ */
 #collectionAccordion {
   --bs-accordion-bg: transparent;
   --bs-accordion-color: inherit;
   --bs-accordion-btn-bg: var(--paper-overlay);
-  --bs-accordion-active-bg: var(--peach-200);
+  --bs-accordion-active-bg: var(--green-200);
   --bs-accordion-active-color: var(--rust-700);
-  --bs-accordion-border-color: var(--peach-200);
+  --bs-accordion-border-color: var(--green-900);
   --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem var(--peach-overlay);
 }
 
@@ -839,7 +843,7 @@ main {
     gap: 36px;
   }
 
-  .policy-hero {
+  .subpage-hero {
     border-radius: var(--bs-border-radius-xxl);
   }
 
