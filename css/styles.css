@@ -696,6 +696,10 @@ main {
   background: var(--green-700);
 }
 
+.order-help h2 {
+  color: var(--paper);
+}
+
 /* --------------- */
 /* Checkout layout */
 /* --------------- */

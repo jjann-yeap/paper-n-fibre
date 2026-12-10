@@ -205,9 +205,6 @@ document.querySelector("[data-same-billing]")?.addEventListener("change", (e) =>
 
 // Color & Size variant price calculator
 const optionPrices = {
-  gray: 0,
-  brown: 0,
-  cream: 0,
   small: 0,
   medium: 5,
   large: 10,
