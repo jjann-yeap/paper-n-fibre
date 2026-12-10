@@ -6,7 +6,6 @@
   --gray-150: #ddd;
   --gray-200: #d9d9d9;
   --gray-400: #aaa;
-  --gray-450: #a4a4a4;
   --gray-500: #999;
   --gray-600: #888;
   --gray-700: #6b6b6b;
@@ -14,7 +13,6 @@
   --gray-900: #292929;
 
   /* Warm Neutrals (Earth & Sand) */
-  --earth-100: rgba(233, 228, 217, 0.748);
   --earth-200: #dcd2c0;
   --earth-250: #d7d0c1;
 
@@ -28,6 +26,7 @@
   --rust-700: #984029;
 
   /* Greens & Sage */
+  --green-200: #c3c0aa;
   --green-300: #aca888b3;
   --green-500: #666b66;
   --green-700: #405449;
@@ -350,7 +349,7 @@ main {
 /* ---------- */
 .values .value-card {  
   color: var(--green-900);
-  background: var(--green-300);
+  background-color: var(--green-300);
 }
 
 @media (max-width: 575px) {
@@ -437,7 +436,7 @@ main {
 }
 
 .color-swatch:focus-visible {
-  outline: 2px solid var(--ring-color);
+  outline: 2px solid var(--rust-700);
   outline-offset: 3px;
 }
 
@@ -447,14 +446,14 @@ main {
   }
 }
 
-
 /* Swatch color definitions */
 .swatch-gray { --swatch-bg: #aaa; }
 .swatch-brown { --swatch-bg: #967436; }
-.swatch-cream { --swatch-bg: #e8cc9a; --swatch-border: #dcdcc4; }
+.swatch-cream { --swatch-bg: #e9d9c9; --swatch-border: #8c7a63; }
 .swatch-pink { --swatch-bg: #eebaf6; }
 .swatch-red { --swatch-bg:#e8345e; }
-.swatch-white { --swatch-bg: #e3e3da; --swatch-border: #e7e7d7; }
+.swatch-white { --swatch-bg: #deded4; --swatch-border: #8c7a63;  }
+.swatch-yellow { --swatch-bg:#ebe40d; }
 .swatch-gold { --swatch-bg:#f1d327; }
 .swatch-orange { --swatch-bg:#f1a501; }
 .swatch-blue { --swatch-bg:#01a1f1; }
@@ -468,7 +467,11 @@ main {
 .qty span {
   color: var(--gray-750);
   background-color: var(--paper);
-  transform: translateY(-50%);
+  transform: translateY(-60%);
+}
+
+.product-detail .qty span {
+  background-color: var(--green-200);
 }
 
 .qty select {
@@ -605,7 +608,7 @@ main {
 /*  item detail */
 /* ------------ */
 .detail-bg {
-  background: var(--earth-200);
+  background-color: var(--green-300);
 }
 
 .main-product-image {
@@ -620,7 +623,7 @@ main {
 
 .thumbs button {
   border: 1px solid transparent;
-  background: var(--earth-250);
+  background: inherit;
   cursor: pointer;
 }
 
@@ -730,24 +733,6 @@ main {
   border-color: var(--green-500);
 }
 
-.checkline {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-}
-
-.shipping-choice {
-  display: flex;
-  justify-content: space-between;
-}
-
-.billing-title {
-  display: flex;
-  align-items: flex-start;
-  flex-direction: column;
-  justify-content: space-between;
-}
-
 .checkout .shipping-choice input {
   accent-color: var(--gray-900);
 }
@@ -780,7 +765,7 @@ main {
 }
 
 .payment-icons .mastercard {
-  border: 1px solid var(--gray-450);
+  border: 1px solid var(--gray-400);
   border-radius: var(--bs-border-radius);
 }
 
@@ -865,7 +850,6 @@ main {
 }
 
 @media (min-width: 768px) {
-
   .billing-title,
   .payment-title {
     align-items: center;
