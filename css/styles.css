@@ -696,8 +696,8 @@ main {
   letter-spacing: -0.6px;
 }
 
-.checkout em,
-.status em {
+.field em,
+.checkout em {
   color: var(--rust-600);
 }
 
