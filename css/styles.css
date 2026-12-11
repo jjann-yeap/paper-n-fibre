@@ -643,7 +643,7 @@ main {
   --bs-accordion-color: inherit;
   --bs-accordion-btn-bg: var(--paper-overlay);
   --bs-accordion-active-bg: var(--green-200);
-  --bs-accordion-active-color: var(--rust-700);
+  --bs-accordion-active-color: var(--gray-750);
   --bs-accordion-border-color: var(--green-900);
   --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem var(--peach-overlay);
 }
@@ -692,16 +692,13 @@ main {
   opacity: 0.4;
 }
 
-.faded-placeholder::placeholder {
-  opacity: 0.3;
-}
-
 .checkout-form h1 {
   letter-spacing: -0.6px;
 }
 
-.checkout em {
-  color: var(--rust-700);
+.checkout em,
+.status em {
+  color: var(--rust-600);
 }
 
 .field {

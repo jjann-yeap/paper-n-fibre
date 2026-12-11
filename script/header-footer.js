@@ -85,16 +85,16 @@ const footer = `<footer class="site-footer py-5 px-3 px-md-5">
       </div>
       <div class="footer-col col-6 col-md col-lg-2 pt-4">
         <h3 class="fs-6 m-0 mb-2">LINK</h3>
-        <a href="#">Check Order Status</a>
+        <a href="${inItemsFolder ? "../order-status.html" : "order-status.html"}">Check Order Status</a>
         <a href="${inItemsFolder ? "../shipping-return-policy.html" : "shipping-return-policy.html"}">Shipping &amp; Returns</a>
-        <a href="#">Track Your Package</a>
+        <a href="${inItemsFolder ? "../tracking.html" : "tracking.html"}">Track Your Package</a>
         <a href="#">Testimonial</a>
       </div>
       <div class="footer-col footer-other col-12 col-md col-lg-3 pt-4">
         <h3 class="fs-6 m-0 mb-2">OTHER</h3>
         <a href="#">Gift Cards</a>
         <a href="#">Custom Request</a>
-        <a href="mailto:hello@paperandfibre.example">Contact Us</a>
+        <a href="mailto:hello@paperandfibre.com">Contact Us</a>
         <a href="#">Terms and Conditions</a>
       </div>
       <small class="footer-copyright d-md-none col-12 pt-3">&copy; 2026 All rights reserved.</small>

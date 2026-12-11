@@ -31,15 +31,86 @@ A responsive, multi-page storefront showcasing handmade craft products.
 ├── checkout.html
 ├── contact.html
 ├── shipping-return-policy.html
+├── status.html
+├── team.html
 ├── items/
+│   └── amigurumi-bear.html
+│   └── amigurumi-cow.html
 │   └── amigurumi-koala.html
+│   └── amigurumi-rabbit.html
+│   └── needle-felt-fox.html
+│   └── papier-mache-corgi.html
+│   └── pepakura-moose.html
 ├── css/
 │   └── styles.css
 ├── script/
 │   └── header-footer.js
 │   └── product-detail.js
 │   └── order.js
+│   └── status.js
 ├── img/
+│   └── hero.avif
+│   └── hero.jpg
+│   └── hero.webp
+│   └── amigurumi/
+│       └── bear 
+│       └── cow  
+│       └── elephant
+│       └── fox
+│       └── giraffe
+│       └── koala
+│       └── lion
+│       └── panda
+│       └── penguin
+│       └── rabbit
+│       └── raccoon
+│       └── turtle
+│   └── crepe-flower/
+│       └── dahlia
+│       └── peony
+│       └── ranunculus
+│   └── needle-felt/
+│       └── bunny
+│       └── cat
+│       └── fox
+│       └── hedgehog
+│       └── mouse
+│       └── owl
+│       └── penguin
+│       └── pig
+│       └── retriever
+│       └── sheep
+│   └── origami/
+│       └── cat
+│       └── dove
+│       └── dragon
+│       └── dragonfly
+│       └── falcon
+│       └── koifish
+│       └── puppy
+│       └── swallow
+│       └── unicorn
+│   └── papier-mache/
+│       └── cat
+│       └── corgi
+│       └── fox
+│       └── rabbit
+│       └── robin
+│       └── squirrel
+│   └── pepakura/
+│   └── icons/
+│       └── cart.svg
+│   └── payment/
+│       └── amex.svg
+│       └── mastercard.svg
+│       └── paypal.svg
+│       └── visa.svg
+│   └── team/
+│       └── team.jpg
+│       └── member1.jpg
+│       └── member2.jpg
+│       └── member3.jpg
+│       └── member4.jpg
 └── favicon/
 ```
 
