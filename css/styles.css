@@ -191,7 +191,7 @@ main {
   display: block;
 }
 
-/* Bootstrap only defines this variable on .navbar, so set it here */
+/* Bootstrap defines this variable on .navbar */
 .nav-toggle .navbar-toggler-icon {
   --bs-navbar-toggler-icon-bg: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='%23b35036' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
   width: 1.75rem;
@@ -347,17 +347,12 @@ main {
 .values .value-card {
   color: var(--green-900);
   background-color: var(--green-300);
+  min-height: 5rem;
 }
 
 .values b {
   font-family: var(--font-logo);
   font-weight: 400;
-}
-
-@media (max-width: 575px) {
-  .values .value-card {
-    min-height: 11rem;
-  }
 }
 
 .content-section h2 {
