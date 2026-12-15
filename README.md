@@ -51,63 +51,65 @@ A responsive, multi-page storefront showcasing handmade craft products.
 │   └── product-detail.js
 │   └── order.js
 │   └── status.js
+│   └── testimonials.js
+│   └── tracking.js
 ├── img/
 │   └── hero.avif
 │   └── hero.jpg
 │   └── hero.webp
 │   └── amigurumi/
-│       └── bear 
-│       └── cow  
-│       └── elephant
-│       └── fox
-│       └── giraffe
-│       └── koala
-│       └── lion
-│       └── panda
-│       └── penguin
-│       └── rabbit
-│       └── raccoon
-│       └── turtle
+│   |   └── bear 
+│   |   └── cow  
+│   |   └── elephant
+│   |   └── fox
+│   |   └── giraffe
+│   |   └── koala
+│   |   └── lion
+│   |   └── panda
+│   |   └── penguin
+│   |   └── rabbit
+│   |   └── raccoon
+│   |   └── turtle
 │   └── crepe-flower/
-│       └── dahlia
-│       └── peony
-│       └── ranunculus
+│   |   └── dahlia
+│   |   └── peony
+│   |   └── ranunculus
 │   └── needle-felt/
-│       └── bunny
-│       └── cat
-│       └── fox
-│       └── hedgehog
-│       └── mouse
-│       └── owl
-│       └── penguin
-│       └── pig
-│       └── retriever
-│       └── sheep
+│   |   └── bunny
+│   |   └── cat
+│   |   └── fox
+│   |   └── hedgehog
+│   |   └── mouse
+│   |   └── owl
+│   |   └── penguin
+│   |   └── pig
+│   |   └── retriever
+│   |   └── sheep
 │   └── origami/
-│       └── cat
-│       └── dove
-│       └── dragon
-│       └── dragonfly
-│       └── falcon
-│       └── koifish
-│       └── puppy
-│       └── swallow
-│       └── unicorn
+│   |   └── cat
+│   |   └── dove
+│   |   └── dragon
+│   |   └── dragonfly
+│   |   └── falcon
+│   |   └── koifish
+│   |   └── puppy
+│   |   └── swallow
+│   |   └── unicorn
 │   └── papier-mache/
-│       └── cat
-│       └── corgi
-│       └── fox
-│       └── rabbit
-│       └── robin
-│       └── squirrel
+│   |   └── cat
+│   |   └── corgi
+│   |   └── fox
+│   |   └── rabbit
+│   |   └── robin
+│   |   └── squirrel
 │   └── pepakura/
 │   └── icons/
-│       └── cart.svg
+│   |   └── cart.svg
 │   └── payment/
-│       └── amex.svg
-│       └── mastercard.svg
-│       └── paypal.svg
-│       └── visa.svg
+│   |   └── amex.svg
+│   |   └── mastercard.svg
+│   |   └── paypal.svg
+│   |   └── visa.svg
 │   └── team/
 │       └── team.jpg
 │       └── member1.jpg
@@ -115,6 +117,8 @@ A responsive, multi-page storefront showcasing handmade craft products.
 │       └── member3.jpg
 │       └── member4.jpg
 └── favicon/
+└── wireframe/
+└── QA/
 ```
 
 ## Run locally
