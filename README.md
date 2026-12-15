@@ -23,16 +23,19 @@ A responsive, multi-page storefront showcasing handmade craft products.
 .
 ├── index.html
 ├── category_amigurumi.html
+├── category_amigurumi2.html
 ├── category_crepe-flower.html
 ├── category_needle-felt.html
 ├── category_origami.html
 ├── category_papier-mache.html
 ├── category_pepakura.html
 ├── checkout.html
-├── contact.html
+├── index.html
 ├── shipping-return-policy.html
-├── status.html
+├── order-status.html
 ├── team.html
+├── testimonials.html
+├── tracking.html
 ├── items/
 │   └── amigurumi-bear.html
 │   └── amigurumi-cow.html
